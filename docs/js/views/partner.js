@@ -62,6 +62,10 @@ async function model(app, key) {
  * @returns {HTMLElement}
  */
 export function renderPartner(app) {
+  // Clear any interview timer from a previous render unconditionally: interviewTab()
+  // only runs for the "interview" tab, so switching away while the timer is running
+  // would otherwise leave it ticking against a detached clock element.
+  globalThis.clearInterval(state.timer);
   const tabs = el(
     "div",
     { class: "tabs", role: "tablist" },
@@ -134,7 +138,6 @@ function interviewTab(app) {
   const hasKey = Boolean(app.store.getKey());
   const status = statusLine();
   const clock = el("p", { class: "clock", role: "timer", "aria-live": "off" });
-  globalThis.clearInterval(state.timer);
 
   const tick = () => {
     if (!clock.isConnected && state.interview.status === "running" && remainingMs(state.interview, Date.now()) > 0) return;
