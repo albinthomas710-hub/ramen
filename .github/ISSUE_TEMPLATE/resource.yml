@@ -1,0 +1,65 @@
+name: Suggest a resource
+description: Add an essay, video, tool, template or community to the Ramen library.
+title: "[Resource] "
+labels: ["resource"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for making the library better for every founder. A maintainer reviews each suggestion; once it gets the `approved` label, a bot opens a pull request that adds it.
+        Write the summary **in your own words** (no copied text), and only suggest things you have actually used.
+  - type: input
+    id: resource_title
+    attributes:
+      label: Title
+      description: The resource's own title.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: Must start with https://
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Author or organisation
+    validations:
+      required: true
+  - type: input
+    id: stage
+    attributes:
+      label: Stages
+      description: "One or more, comma-separated: founder, problem, users, build, launch, grow, apply"
+      placeholder: users, launch
+    validations:
+      required: true
+  - type: input
+    id: type
+    attributes:
+      label: Type
+      description: "One of: essay, video, course, guide, tool, template, book, community, dataset, program"
+    validations:
+      required: true
+  - type: input
+    id: cost
+    attributes:
+      label: Cost
+      description: "One of: free, freemium, paid"
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Why founders should read or use it
+      description: 20-280 characters, in your own words. What will a founder get out of it?
+    validations:
+      required: true
+  - type: input
+    id: tags
+    attributes:
+      label: Tags
+      description: Optional, comma-separated, lowercase (e.g. pricing, cold-email)

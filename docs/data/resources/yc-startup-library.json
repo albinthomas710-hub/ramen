@@ -1,0 +1,24 @@
+{
+  "slug": "yc-startup-library",
+  "title": "YC Startup Library",
+  "url": "https://www.ycombinator.com/library",
+  "author": "Y Combinator",
+  "stage": [
+    "founder",
+    "problem",
+    "users",
+    "build",
+    "launch",
+    "grow",
+    "apply"
+  ],
+  "type": "guide",
+  "cost": "free",
+  "summary": "YC's searchable library of essays, videos and podcasts from partners and founders, organised by topic.",
+  "tags": [
+    "yc",
+    "essential"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

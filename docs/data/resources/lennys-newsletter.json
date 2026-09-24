@@ -1,0 +1,18 @@
+{
+  "slug": "lennys-newsletter",
+  "title": "Lenny's Newsletter",
+  "url": "https://www.lennysnewsletter.com/",
+  "author": "Lenny Rachitsky",
+  "stage": [
+    "grow"
+  ],
+  "type": "community",
+  "cost": "freemium",
+  "summary": "The most-read newsletter on product and growth, with benchmarks for retention, activation and B2B growth. Many posts are free.",
+  "tags": [
+    "growth",
+    "product"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

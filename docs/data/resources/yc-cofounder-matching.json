@@ -1,0 +1,18 @@
+{
+  "slug": "yc-cofounder-matching",
+  "title": "YC Co-Founder Matching",
+  "url": "https://www.ycombinator.com/cofounder-matching",
+  "author": "Y Combinator",
+  "stage": [
+    "founder"
+  ],
+  "type": "community",
+  "cost": "free",
+  "summary": "YC's free platform for finding a co-founder. Profiles are matched on skills, interests and commitment level, and it is open to founders worldwide.",
+  "tags": [
+    "yc",
+    "cofounders"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

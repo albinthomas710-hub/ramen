@@ -1,0 +1,19 @@
+{
+  "slug": "indie-hackers",
+  "title": "Indie Hackers",
+  "url": "https://www.indiehackers.com/",
+  "author": "Indie Hackers",
+  "stage": [
+    "launch",
+    "grow"
+  ],
+  "type": "community",
+  "cost": "free",
+  "summary": "Community of founders sharing revenue numbers, launch stories and growth tactics. Good for honest feedback on early products.",
+  "tags": [
+    "community",
+    "bootstrapping"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

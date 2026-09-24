@@ -1,0 +1,18 @@
+{
+  "slug": "schlep-blindness",
+  "title": "Schlep Blindness",
+  "url": "https://paulgraham.com/schlep.html",
+  "author": "Paul Graham",
+  "stage": [
+    "problem"
+  ],
+  "type": "essay",
+  "cost": "free",
+  "summary": "Founders unconsciously avoid tedious, unglamorous problems. Those schleps are often exactly where the great opportunities hide (Stripe is the classic example).",
+  "tags": [
+    "pg",
+    "ideas"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "supabase",
+  "title": "Supabase",
+  "url": "https://supabase.com/",
+  "author": "Supabase",
+  "stage": [
+    "build"
+  ],
+  "type": "tool",
+  "cost": "freemium",
+  "summary": "Open-source Postgres database with auth, storage and APIs. The free tier covers most MVPs; note that inactive free projects get paused.",
+  "tags": [
+    "database",
+    "auth",
+    "open-source"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

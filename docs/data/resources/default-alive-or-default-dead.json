@@ -1,0 +1,20 @@
+{
+  "slug": "default-alive-or-default-dead",
+  "title": "Default Alive or Default Dead?",
+  "url": "https://paulgraham.com/aord.html",
+  "author": "Paul Graham",
+  "stage": [
+    "grow",
+    "apply"
+  ],
+  "type": "essay",
+  "cost": "free",
+  "summary": "The question every founder should be able to answer: on current expenses and growth, do you reach profitability before the money runs out? Ramen's calculator implements it.",
+  "tags": [
+    "pg",
+    "runway",
+    "essential"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

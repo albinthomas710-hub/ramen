@@ -1,0 +1,18 @@
+{
+  "slug": "cal-com",
+  "title": "Cal.com",
+  "url": "https://cal.com/",
+  "author": "Cal.com",
+  "stage": [
+    "users"
+  ],
+  "type": "tool",
+  "cost": "freemium",
+  "summary": "Open-source scheduling links so busy people can book a customer interview with you in one click.",
+  "tags": [
+    "scheduling",
+    "open-source"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

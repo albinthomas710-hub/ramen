@@ -1,0 +1,16 @@
+[
+  { "id": "fifty-chars", "section": "Company", "text": "Describe what your company does in 50 characters or less.", "limit": 50, "tip": "Plain words a 12-year-old understands. No buzzwords." },
+  { "id": "what", "section": "Company", "text": "What is your company going to make? Describe your product and what it does or will do.", "tip": "Say what it does for whom, then how. Concrete beats clever." },
+  { "id": "location", "section": "Company", "text": "Where do you live now, and where would the company be based after the program?" },
+  { "id": "progress", "section": "Progress", "text": "How far along are you?", "tip": "What exists today and who uses it. Numbers from your logs help." },
+  { "id": "time-working", "section": "Progress", "text": "How long have each of you been working on this? How much of that has been full-time?" },
+  { "id": "users", "section": "Progress", "text": "Are people using your product? How many active users or customers do you have?", "tip": "Active means they came back. Be precise and honest." },
+  { "id": "revenue", "section": "Progress", "text": "Do you have revenue? If so, how much, and how fast is it growing?" },
+  { "id": "why-idea", "section": "Idea", "text": "Why did you pick this idea to work on? Do you have domain expertise? How do you know people need what you are making?", "tip": "Tell the moment you saw the problem, then the evidence: interviews, commitments, quotes." },
+  { "id": "competitors", "section": "Idea", "text": "Who are your competitors? What do you understand about your business that they don't?", "tip": "Name them, including spreadsheets and doing nothing. The insight is the important part." },
+  { "id": "money", "section": "Idea", "text": "How do or will you make money? How much could you make?", "tip": "A simple bottom-up estimate: number of customers times what each pays." },
+  { "id": "other-ideas", "section": "Idea", "text": "If you had any other ideas you considered applying with, list them." },
+  { "id": "impressive", "section": "Founders", "text": "Tell us about the most impressive thing, other than this startup, that you have built or achieved.", "tip": "Something you did, with a number or result. Small but real beats big but vague." },
+  { "id": "hack", "section": "Founders", "text": "Tell us about a time you most successfully hacked some (non-computer) system to your advantage.", "tip": "They are looking for relentless resourcefulness. Tell a short story." },
+  { "id": "why-apply", "section": "Founders", "text": "What convinced you to apply? Did someone encourage you to apply?" }
+]

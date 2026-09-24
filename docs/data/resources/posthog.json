@@ -1,0 +1,19 @@
+{
+  "slug": "posthog",
+  "title": "PostHog",
+  "url": "https://posthog.com/",
+  "author": "PostHog",
+  "stage": [
+    "build",
+    "grow"
+  ],
+  "type": "tool",
+  "cost": "freemium",
+  "summary": "Open-source product analytics, session replay and feature flags, with a large free tier. Measure what users actually do, not what they say.",
+  "tags": [
+    "analytics",
+    "open-source"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

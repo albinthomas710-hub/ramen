@@ -1,0 +1,18 @@
+{
+  "slug": "ramen-profitable",
+  "title": "Ramen Profitable",
+  "url": "https://paulgraham.com/ramenprofitable.html",
+  "author": "Paul Graham",
+  "stage": [
+    "grow"
+  ],
+  "type": "essay",
+  "cost": "free",
+  "summary": "Making just enough to pay the founders' living expenses changes everything: you stop needing investors and can raise on your own terms. Ramen is named after it.",
+  "tags": [
+    "pg",
+    "runway"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

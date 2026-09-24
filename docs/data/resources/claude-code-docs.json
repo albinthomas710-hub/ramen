@@ -1,0 +1,18 @@
+{
+  "slug": "claude-code-docs",
+  "title": "Claude Code documentation",
+  "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+  "author": "Anthropic",
+  "stage": [
+    "build"
+  ],
+  "type": "guide",
+  "cost": "free",
+  "summary": "Official docs for Claude Code, the agentic coding tool that reads your repo, edits files and runs commands. Start here before building your MVP with it.",
+  "tags": [
+    "ai-agents",
+    "claude-code"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

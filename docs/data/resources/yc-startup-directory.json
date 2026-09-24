@@ -1,0 +1,20 @@
+{
+  "slug": "yc-startup-directory",
+  "title": "YC Startup Directory",
+  "url": "https://www.ycombinator.com/companies",
+  "author": "Y Combinator",
+  "stage": [
+    "problem",
+    "apply"
+  ],
+  "type": "dataset",
+  "cost": "free",
+  "summary": "Every YC company, searchable by batch, industry and region. Check who is already working on your idea and how funded companies describe themselves.",
+  "tags": [
+    "yc",
+    "research",
+    "competitors"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

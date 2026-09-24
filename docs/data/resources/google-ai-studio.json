@@ -1,0 +1,19 @@
+{
+  "slug": "google-ai-studio",
+  "title": "Google AI Studio",
+  "url": "https://aistudio.google.com/",
+  "author": "Google",
+  "stage": [
+    "build"
+  ],
+  "type": "tool",
+  "cost": "freemium",
+  "summary": "Get a free Gemini API key and prototype prompts. Ramen, Hairfire and many MVPs run their AI features on its free tier.",
+  "tags": [
+    "ai",
+    "api",
+    "free-tier"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

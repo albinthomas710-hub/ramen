@@ -1,0 +1,22 @@
+{
+  "slug": "startup-school",
+  "title": "YC Startup School",
+  "url": "https://www.startupschool.org/",
+  "author": "Y Combinator",
+  "stage": [
+    "founder",
+    "problem",
+    "users",
+    "build"
+  ],
+  "type": "course",
+  "cost": "free",
+  "summary": "YC's free online course covering ideas, MVPs, talking to users, growth and fundraising, with weekly progress updates and a founder community.",
+  "tags": [
+    "yc",
+    "course",
+    "essential"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

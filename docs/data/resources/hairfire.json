@@ -1,0 +1,20 @@
+{
+  "slug": "hairfire",
+  "title": "Hairfire",
+  "url": "https://albinthomas710-hub.github.io/hairfire/",
+  "author": "Albin",
+  "stage": [
+    "problem",
+    "users"
+  ],
+  "type": "tool",
+  "cost": "free",
+  "summary": "Open-source tool that mines real complaints from Hacker News and forums, clusters them into candidate startups, and checks every quote against its source. Ramen's sister project.",
+  "tags": [
+    "ideas",
+    "open-source",
+    "research"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

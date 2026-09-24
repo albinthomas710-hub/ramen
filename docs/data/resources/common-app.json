@@ -1,0 +1,18 @@
+{
+  "slug": "common-app",
+  "title": "Common App",
+  "url": "https://www.commonapp.org/",
+  "author": "Common App",
+  "stage": [
+    "founder"
+  ],
+  "type": "tool",
+  "cost": "free",
+  "summary": "The application platform used by most selective US colleges. Its activities and essay sections are where startup and project work gets counted.",
+  "tags": [
+    "university",
+    "students"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

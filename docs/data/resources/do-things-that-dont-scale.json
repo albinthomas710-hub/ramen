@@ -1,0 +1,20 @@
+{
+  "slug": "do-things-that-dont-scale",
+  "title": "Do Things That Don't Scale",
+  "url": "https://paulgraham.com/ds.html",
+  "author": "Paul Graham",
+  "stage": [
+    "users",
+    "launch"
+  ],
+  "type": "essay",
+  "cost": "free",
+  "summary": "Recruit your first users by hand, delight them beyond reason, and do manually what you'll automate later. Airbnb and Stripe did.",
+  "tags": [
+    "pg",
+    "essential",
+    "early-users"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

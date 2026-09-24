@@ -1,0 +1,18 @@
+{
+  "slug": "yc-apply",
+  "title": "Apply to Y Combinator",
+  "url": "https://www.ycombinator.com/apply",
+  "author": "Y Combinator",
+  "stage": [
+    "apply"
+  ],
+  "type": "program",
+  "cost": "free",
+  "summary": "The YC application page, with dates for the next batch and the deal terms. Applying is free and you can apply at any stage, even with just an idea.",
+  "tags": [
+    "yc",
+    "accelerators"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

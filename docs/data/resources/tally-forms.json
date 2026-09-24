@@ -1,0 +1,19 @@
+{
+  "slug": "tally-forms",
+  "title": "Tally",
+  "url": "https://tally.so/",
+  "author": "Tally",
+  "stage": [
+    "users",
+    "launch"
+  ],
+  "type": "tool",
+  "cost": "freemium",
+  "summary": "Free form builder for waitlists, screener surveys and interview sign-ups. Generous free tier with no response limits.",
+  "tags": [
+    "forms",
+    "no-code"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

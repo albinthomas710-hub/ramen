@@ -1,0 +1,19 @@
+{
+  "slug": "startup-mistakes",
+  "title": "The 18 Mistakes That Kill Startups",
+  "url": "https://paulgraham.com/startupmistakes.html",
+  "author": "Paul Graham",
+  "stage": [
+    "launch",
+    "build"
+  ],
+  "type": "essay",
+  "cost": "free",
+  "summary": "The failure patterns PG saw most at YC: single founders, bad location, marginal niches, launching too late, not wanting to get your hands dirty, and more.",
+  "tags": [
+    "pg",
+    "mistakes"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

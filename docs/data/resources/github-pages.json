@@ -1,0 +1,19 @@
+{
+  "slug": "github-pages",
+  "title": "GitHub Pages",
+  "url": "https://pages.github.com/",
+  "author": "GitHub",
+  "stage": [
+    "build",
+    "launch"
+  ],
+  "type": "tool",
+  "cost": "free",
+  "summary": "Free static hosting straight from a GitHub repo. Enough to launch a landing page or a browser-only app at zero cost.",
+  "tags": [
+    "hosting",
+    "free-tier"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

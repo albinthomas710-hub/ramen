@@ -1,0 +1,1059 @@
+[
+  {
+    "slug": "a-students-guide-to-startups",
+    "title": "A Student's Guide to Startups",
+    "url": "https://paulgraham.com/mit.html",
+    "author": "Paul Graham",
+    "stage": [
+      "founder"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "Why being a student is a good time to start, how to find co-founders among classmates, and why you should build things before you have a plan.",
+    "tags": [
+      "pg",
+      "students",
+      "cofounders"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "a16z-speedrun",
+    "title": "a16z speedrun",
+    "url": "https://speedrun.a16z.com/",
+    "author": "Andreessen Horowitz",
+    "stage": [
+      "apply"
+    ],
+    "type": "program",
+    "cost": "free",
+    "summary": "a16z's accelerator for early-stage startups, originally focused on games and now broader, with investment, a program in San Francisco and a16z's network.",
+    "tags": [
+      "accelerators",
+      "a16z"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "yc-apply",
+    "title": "Apply to Y Combinator",
+    "url": "https://www.ycombinator.com/apply",
+    "author": "Y Combinator",
+    "stage": [
+      "apply"
+    ],
+    "type": "program",
+    "cost": "free",
+    "summary": "The YC application page, with dates for the next batch and the deal terms. Applying is free and you can apply at any stage, even with just an idea.",
+    "tags": [
+      "yc",
+      "accelerators"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "before-the-startup",
+    "title": "Before the Startup",
+    "url": "https://paulgraham.com/before.html",
+    "author": "Paul Graham",
+    "stage": [
+      "founder"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "What students and first-time founders get wrong about startups: counterintuitive truths, why you can't fake it, and why the best preparation is learning and working on hard problems.",
+    "tags": [
+      "pg",
+      "students",
+      "mindset"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "cal-com",
+    "title": "Cal.com",
+    "url": "https://cal.com/",
+    "author": "Cal.com",
+    "stage": [
+      "users"
+    ],
+    "type": "tool",
+    "cost": "freemium",
+    "summary": "Open-source scheduling links so busy people can book a customer interview with you in one click.",
+    "tags": [
+      "scheduling",
+      "open-source"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "claude-code-docs",
+    "title": "Claude Code documentation",
+    "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+    "author": "Anthropic",
+    "stage": [
+      "build"
+    ],
+    "type": "guide",
+    "cost": "free",
+    "summary": "Official docs for Claude Code, the agentic coding tool that reads your repo, edits files and runs commands. Start here before building your MVP with it.",
+    "tags": [
+      "ai-agents",
+      "claude-code"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "cloudflare-pages",
+    "title": "Cloudflare Pages",
+    "url": "https://pages.cloudflare.com/",
+    "author": "Cloudflare",
+    "stage": [
+      "build",
+      "launch"
+    ],
+    "type": "tool",
+    "cost": "freemium",
+    "summary": "Free hosting for static sites and front-end apps, with serverless functions when you need a little backend.",
+    "tags": [
+      "hosting",
+      "free-tier"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "common-app",
+    "title": "Common App",
+    "url": "https://www.commonapp.org/",
+    "author": "Common App",
+    "stage": [
+      "founder"
+    ],
+    "type": "tool",
+    "cost": "free",
+    "summary": "The application platform used by most selective US colleges. Its activities and essay sections are where startup and project work gets counted.",
+    "tags": [
+      "university",
+      "students"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "default-alive-or-default-dead",
+    "title": "Default Alive or Default Dead?",
+    "url": "https://paulgraham.com/aord.html",
+    "author": "Paul Graham",
+    "stage": [
+      "grow",
+      "apply"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "The question every founder should be able to answer: on current expenses and growth, do you reach profitability before the money runs out? Ramen's calculator implements it.",
+    "tags": [
+      "pg",
+      "runway",
+      "essential"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "do-things-that-dont-scale",
+    "title": "Do Things That Don't Scale",
+    "url": "https://paulgraham.com/ds.html",
+    "author": "Paul Graham",
+    "stage": [
+      "users",
+      "launch"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "Recruit your first users by hand, delight them beyond reason, and do manually what you'll automate later. Airbnb and Stripe did.",
+    "tags": [
+      "pg",
+      "essential",
+      "early-users"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "educationusa",
+    "title": "EducationUSA",
+    "url": "https://educationusa.state.gov/",
+    "author": "U.S. Department of State",
+    "stage": [
+      "founder"
+    ],
+    "type": "guide",
+    "cost": "free",
+    "summary": "The U.S. government's free advising network for international students applying to American universities, with advising centres in most countries.",
+    "tags": [
+      "university",
+      "international",
+      "students"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "first-round-review",
+    "title": "First Round Review",
+    "url": "https://review.firstround.com/",
+    "author": "First Round Capital",
+    "stage": [
+      "build",
+      "grow"
+    ],
+    "type": "guide",
+    "cost": "free",
+    "summary": "Long-form tactical articles from operators on hiring, management, product and go-to-market. Very high signal for early teams.",
+    "tags": [
+      "tactics",
+      "management"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "founder-mode",
+    "title": "Founder Mode",
+    "url": "https://paulgraham.com/foundermode.html",
+    "author": "Paul Graham",
+    "stage": [
+      "grow"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "Why the conventional advice to hire good people and give them room fails founders as they scale, and how founders run companies differently from professional managers.",
+    "tags": [
+      "pg",
+      "management"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "github-pages",
+    "title": "GitHub Pages",
+    "url": "https://pages.github.com/",
+    "author": "GitHub",
+    "stage": [
+      "build",
+      "launch"
+    ],
+    "type": "tool",
+    "cost": "free",
+    "summary": "Free static hosting straight from a GitHub repo. Enough to launch a landing page or a browser-only app at zero cost.",
+    "tags": [
+      "hosting",
+      "free-tier"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "google-ai-studio",
+    "title": "Google AI Studio",
+    "url": "https://aistudio.google.com/",
+    "author": "Google",
+    "stage": [
+      "build"
+    ],
+    "type": "tool",
+    "cost": "freemium",
+    "summary": "Get a free Gemini API key and prototype prompts. Ramen, Hairfire and many MVPs run their AI features on its free tier.",
+    "tags": [
+      "ai",
+      "api",
+      "free-tier"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "gstack",
+    "title": "gstack",
+    "url": "https://github.com/garrytan/gstack",
+    "author": "Garry Tan",
+    "stage": [
+      "build"
+    ],
+    "type": "tool",
+    "cost": "free",
+    "summary": "Open-source Claude Code skills from YC's CEO that act as your virtual team: office hours, CEO and eng plan reviews, code review, QA and shipping.",
+    "tags": [
+      "ai-agents",
+      "open-source",
+      "claude-code"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "hacker-news",
+    "title": "Hacker News",
+    "url": "https://news.ycombinator.com/",
+    "author": "Y Combinator",
+    "stage": [
+      "problem",
+      "launch"
+    ],
+    "type": "community",
+    "cost": "free",
+    "summary": "The forum where many technical founders read, argue and launch. Search it for complaints in your market and to see what builders care about.",
+    "tags": [
+      "community",
+      "research"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "hairfire",
+    "title": "Hairfire",
+    "url": "https://albinthomas710-hub.github.io/hairfire/",
+    "author": "Albin",
+    "stage": [
+      "problem",
+      "users"
+    ],
+    "type": "tool",
+    "cost": "free",
+    "summary": "Open-source tool that mines real complaints from Hacker News and forums, clusters them into candidate startups, and checks every quote against its source. Ramen's sister project.",
+    "tags": [
+      "ideas",
+      "open-source",
+      "research"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "high-growth-handbook",
+    "title": "High Growth Handbook",
+    "url": "https://growth.eladgil.com/",
+    "author": "Elad Gil",
+    "stage": [
+      "grow"
+    ],
+    "type": "book",
+    "cost": "freemium",
+    "summary": "Elad Gil's playbook for scaling after product/market fit: hiring executives, boards, M&A and late-stage fundraising, with interviews from top operators.",
+    "tags": [
+      "scaling",
+      "hiring"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "how-not-to-die",
+    "title": "How Not to Die",
+    "url": "https://paulgraham.com/die.html",
+    "author": "Paul Graham",
+    "stage": [
+      "launch",
+      "grow"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "Most startups that die are not killed; they give up. If you can avoid dying you will probably succeed, so the first job is just to not give up.",
+    "tags": [
+      "pg",
+      "mindset"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "superhuman-pmf-engine",
+    "title": "How Superhuman Built an Engine to Find Product/Market Fit",
+    "url": "https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit",
+    "author": "First Round Review",
+    "stage": [
+      "users",
+      "grow"
+    ],
+    "type": "guide",
+    "cost": "free",
+    "summary": "Rahul Vohra's method: ask users how they'd feel if they could no longer use the product, and track the share who'd be very disappointed as a PMF score.",
+    "tags": [
+      "pmf",
+      "surveys"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "how-to-be-successful",
+    "title": "How To Be Successful",
+    "url": "https://blog.samaltman.com/how-to-be-successful",
+    "author": "Sam Altman",
+    "stage": [
+      "founder"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "Thirteen principles for outsized success: compound yourself, have almost too much self-belief, learn to think independently, and get good at sales.",
+    "tags": [
+      "mindset",
+      "career"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "how-to-convince-investors",
+    "title": "How to Convince Investors",
+    "url": "https://paulgraham.com/convince.html",
+    "author": "Paul Graham",
+    "stage": [
+      "apply"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "Investors are looking for founders who will build a successful company, and the best way to convince them is to convince yourself first.",
+    "tags": [
+      "pg",
+      "fundraising"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "how-to-do-great-work",
+    "title": "How to Do Great Work",
+    "url": "https://paulgraham.com/greatwork.html",
+    "author": "Paul Graham",
+    "stage": [
+      "founder"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "A long guide to picking what to work on and doing exceptional work: curiosity, delight, ambition and staying on the frontier of a field.",
+    "tags": [
+      "pg",
+      "mindset",
+      "ambition"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "how-to-get-startup-ideas",
+    "title": "How to Get Startup Ideas",
+    "url": "https://paulgraham.com/startupideas.html",
+    "author": "Paul Graham",
+    "stage": [
+      "problem"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "The best ideas are noticed, not brainstormed: live in the future and build what's missing. Covers schlep blindness, sitcom ideas and why a small but intense need beats a big mild one.",
+    "tags": [
+      "pg",
+      "ideas",
+      "essential"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "how-to-raise-money",
+    "title": "How to Raise Money",
+    "url": "https://paulgraham.com/fr.html",
+    "author": "Paul Graham",
+    "stage": [
+      "apply"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "PG's complete guide to seed fundraising: when to raise, how to talk to investors, how to get multiple offers, and why you shouldn't let fundraising take over.",
+    "tags": [
+      "pg",
+      "fundraising",
+      "essential"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "indie-hackers",
+    "title": "Indie Hackers",
+    "url": "https://www.indiehackers.com/",
+    "author": "Indie Hackers",
+    "stage": [
+      "launch",
+      "grow"
+    ],
+    "type": "community",
+    "cost": "free",
+    "summary": "Community of founders sharing revenue numbers, launch stories and growth tactics. Good for honest feedback on early products.",
+    "tags": [
+      "community",
+      "bootstrapping"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "lennys-newsletter",
+    "title": "Lenny's Newsletter",
+    "url": "https://www.lennysnewsletter.com/",
+    "author": "Lenny Rachitsky",
+    "stage": [
+      "grow"
+    ],
+    "type": "community",
+    "cost": "freemium",
+    "summary": "The most-read newsletter on product and growth, with benchmarks for retention, activation and B2B growth. Many posts are free.",
+    "tags": [
+      "growth",
+      "product"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "linear",
+    "title": "Linear",
+    "url": "https://linear.app/",
+    "author": "Linear",
+    "stage": [
+      "build"
+    ],
+    "type": "tool",
+    "cost": "freemium",
+    "summary": "Fast issue tracker for planning and shipping in weekly cycles. The free plan is enough for a small team.",
+    "tags": [
+      "planning"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "organic-startup-ideas",
+    "title": "Organic Startup Ideas",
+    "url": "https://paulgraham.com/organic.html",
+    "author": "Paul Graham",
+    "stage": [
+      "problem"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "Ask what you wish someone would build for you. Ideas that grow out of your own needs tend to be real ones.",
+    "tags": [
+      "pg",
+      "ideas"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "posthog",
+    "title": "PostHog",
+    "url": "https://posthog.com/",
+    "author": "PostHog",
+    "stage": [
+      "build",
+      "grow"
+    ],
+    "type": "tool",
+    "cost": "freemium",
+    "summary": "Open-source product analytics, session replay and feature flags, with a large free tier. Measure what users actually do, not what they say.",
+    "tags": [
+      "analytics",
+      "open-source"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "product-hunt-launch-guide",
+    "title": "Product Hunt launch guide",
+    "url": "https://www.producthunt.com/launch",
+    "author": "Product Hunt",
+    "stage": [
+      "launch"
+    ],
+    "type": "guide",
+    "cost": "free",
+    "summary": "Product Hunt's own guide to preparing and running a launch day. Treat it as one channel for early users, not a growth strategy.",
+    "tags": [
+      "launch"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "ramen-profitable",
+    "title": "Ramen Profitable",
+    "url": "https://paulgraham.com/ramenprofitable.html",
+    "author": "Paul Graham",
+    "stage": [
+      "grow"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "Making just enough to pay the founders' living expenses changes everything: you stop needing investors and can raise on your own terms. Ramen is named after it.",
+    "tags": [
+      "pg",
+      "runway"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "relentlessly-resourceful",
+    "title": "Relentlessly Resourceful",
+    "url": "https://paulgraham.com/relres.html",
+    "author": "Paul Graham",
+    "stage": [
+      "founder"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "The two words PG uses to describe the founders who succeed: they bend the world to their will instead of waiting for permission or instructions.",
+    "tags": [
+      "pg",
+      "mindset"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "schlep-blindness",
+    "title": "Schlep Blindness",
+    "url": "https://paulgraham.com/schlep.html",
+    "author": "Paul Graham",
+    "stage": [
+      "problem"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "Founders unconsciously avoid tedious, unglamorous problems. Those schleps are often exactly where the great opportunities hide (Stripe is the classic example).",
+    "tags": [
+      "pg",
+      "ideas"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "show-hn-guidelines",
+    "title": "Show HN guidelines",
+    "url": "https://news.ycombinator.com/showhn.html",
+    "author": "Hacker News",
+    "stage": [
+      "launch"
+    ],
+    "type": "guide",
+    "cost": "free",
+    "summary": "The rules for launching on Hacker News: show something people can actually try, keep the title plain, and be around to answer comments.",
+    "tags": [
+      "launch",
+      "hn"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "startup-equals-growth",
+    "title": "Startup = Growth",
+    "url": "https://paulgraham.com/growth.html",
+    "author": "Paul Graham",
+    "stage": [
+      "grow"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "A startup is a company designed to grow fast. Why 5-7% a week is the YC benchmark, and how a growth target focuses every decision.",
+    "tags": [
+      "pg",
+      "growth",
+      "essential"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "startup-playbook",
+    "title": "Startup Playbook",
+    "url": "https://playbook.samaltman.com/",
+    "author": "Sam Altman",
+    "stage": [
+      "founder",
+      "problem",
+      "build",
+      "grow"
+    ],
+    "type": "guide",
+    "cost": "free",
+    "summary": "A compact guide from YC's former president covering idea, product, team and execution, and growth. A good single-sitting overview of the whole journey.",
+    "tags": [
+      "yc",
+      "overview"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "stripe-atlas",
+    "title": "Stripe Atlas",
+    "url": "https://stripe.com/atlas",
+    "author": "Stripe",
+    "stage": [
+      "apply",
+      "build"
+    ],
+    "type": "tool",
+    "cost": "paid",
+    "summary": "Incorporate a US Delaware C-corp from anywhere in the world, the standard structure US investors and accelerators expect.",
+    "tags": [
+      "legal",
+      "incorporation",
+      "international"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "supabase",
+    "title": "Supabase",
+    "url": "https://supabase.com/",
+    "author": "Supabase",
+    "stage": [
+      "build"
+    ],
+    "type": "tool",
+    "cost": "freemium",
+    "summary": "Open-source Postgres database with auth, storage and APIs. The free tier covers most MVPs; note that inactive free projects get paused.",
+    "tags": [
+      "database",
+      "auth",
+      "open-source"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "tally-forms",
+    "title": "Tally",
+    "url": "https://tally.so/",
+    "author": "Tally",
+    "stage": [
+      "users",
+      "launch"
+    ],
+    "type": "tool",
+    "cost": "freemium",
+    "summary": "Free form builder for waitlists, screener surveys and interview sign-ups. Generous free tier with no response limits.",
+    "tags": [
+      "forms",
+      "no-code"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "startup-mistakes",
+    "title": "The 18 Mistakes That Kill Startups",
+    "url": "https://paulgraham.com/startupmistakes.html",
+    "author": "Paul Graham",
+    "stage": [
+      "launch",
+      "build"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "The failure patterns PG saw most at YC: single founders, bad location, marginal niches, launching too late, not wanting to get your hands dirty, and more.",
+    "tags": [
+      "pg",
+      "mistakes"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "the-anatomy-of-determination",
+    "title": "The Anatomy of Determination",
+    "url": "https://paulgraham.com/determination.html",
+    "author": "Paul Graham",
+    "stage": [
+      "founder"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "Determination matters more than intelligence for founders. How willfulness, discipline and ambition combine, and how to build more of each.",
+    "tags": [
+      "pg",
+      "mindset"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "holloway-equity-guide",
+    "title": "The Holloway Guide to Equity Compensation",
+    "url": "https://www.holloway.com/g/equity-compensation",
+    "author": "Holloway",
+    "stage": [
+      "founder",
+      "apply"
+    ],
+    "type": "guide",
+    "cost": "freemium",
+    "summary": "The clearest guide to stock, options, vesting and taxes for founders and early employees. Read it before splitting equity with co-founders.",
+    "tags": [
+      "equity",
+      "cofounders",
+      "legal"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "the-mom-test",
+    "title": "The Mom Test",
+    "url": "https://www.momtestbook.com/",
+    "author": "Rob Fitzpatrick",
+    "stage": [
+      "users"
+    ],
+    "type": "book",
+    "cost": "paid",
+    "summary": "The best short book on customer conversations: talk about their life instead of your idea, ask about specifics in the past, and treat compliments as noise. Ramen's interview lab is built on it.",
+    "tags": [
+      "interviews",
+      "essential"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "product-market-fit-marc-andreessen",
+    "title": "The Only Thing That Matters",
+    "url": "https://pmarchive.com/guide_to_startups_part4.html",
+    "author": "Marc Andreessen",
+    "stage": [
+      "users",
+      "grow"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "The essay that popularised product/market fit. Market matters most, and you can always feel whether fit is happening or not.",
+    "tags": [
+      "pmf",
+      "a16z"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "what-youll-wish-youd-known",
+    "title": "What You'll Wish You'd Known",
+    "url": "https://paulgraham.com/hs.html",
+    "author": "Paul Graham",
+    "stage": [
+      "founder"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "A talk written for high school students: stay upwind, work on hard problems you choose yourself, and don't let anyone tell you your path is fixed.",
+    "tags": [
+      "pg",
+      "students",
+      "mindset"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "why-to-not-not-start-a-startup",
+    "title": "Why to Not Not Start a Startup",
+    "url": "https://paulgraham.com/notnot.html",
+    "author": "Paul Graham",
+    "stage": [
+      "founder"
+    ],
+    "type": "essay",
+    "cost": "free",
+    "summary": "PG takes apart the common reasons people give for not starting a startup: too young, too inexperienced, no idea, no co-founder.",
+    "tags": [
+      "pg",
+      "mindset",
+      "students"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "sequoia-business-plan",
+    "title": "Writing a Business Plan",
+    "url": "https://www.sequoiacap.com/article/writing-a-business-plan/",
+    "author": "Sequoia Capital",
+    "stage": [
+      "apply"
+    ],
+    "type": "template",
+    "cost": "free",
+    "summary": "Sequoia's classic outline for a pitch: purpose, problem, solution, why now, market, competition, product, business model, team and vision.",
+    "tags": [
+      "pitch",
+      "fundraising"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "yc-cofounder-matching",
+    "title": "YC Co-Founder Matching",
+    "url": "https://www.ycombinator.com/cofounder-matching",
+    "author": "Y Combinator",
+    "stage": [
+      "founder"
+    ],
+    "type": "community",
+    "cost": "free",
+    "summary": "YC's free platform for finding a co-founder. Profiles are matched on skills, interests and commitment level, and it is open to founders worldwide.",
+    "tags": [
+      "yc",
+      "cofounders"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "yc-requests-for-startups",
+    "title": "YC Requests for Startups",
+    "url": "https://www.ycombinator.com/rfs",
+    "author": "Y Combinator",
+    "stage": [
+      "problem"
+    ],
+    "type": "guide",
+    "cost": "free",
+    "summary": "The problem areas YC partners most want founders to work on, with an explanation of each. Useful for seeing where the smartest investors think the future is.",
+    "tags": [
+      "yc",
+      "ideas"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "yc-safe-documents",
+    "title": "YC SAFE financing documents",
+    "url": "https://www.ycombinator.com/documents",
+    "author": "Y Combinator",
+    "stage": [
+      "apply"
+    ],
+    "type": "template",
+    "cost": "free",
+    "summary": "The standard SAFE (simple agreement for future equity) documents most early-stage rounds use, with user guides explaining how they convert.",
+    "tags": [
+      "fundraising",
+      "legal"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "yc-startup-directory",
+    "title": "YC Startup Directory",
+    "url": "https://www.ycombinator.com/companies",
+    "author": "Y Combinator",
+    "stage": [
+      "problem",
+      "apply"
+    ],
+    "type": "dataset",
+    "cost": "free",
+    "summary": "Every YC company, searchable by batch, industry and region. Check who is already working on your idea and how funded companies describe themselves.",
+    "tags": [
+      "yc",
+      "research",
+      "competitors"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "yc-startup-library",
+    "title": "YC Startup Library",
+    "url": "https://www.ycombinator.com/library",
+    "author": "Y Combinator",
+    "stage": [
+      "founder",
+      "problem",
+      "users",
+      "build",
+      "launch",
+      "grow",
+      "apply"
+    ],
+    "type": "guide",
+    "cost": "free",
+    "summary": "YC's searchable library of essays, videos and podcasts from partners and founders, organised by topic.",
+    "tags": [
+      "yc",
+      "essential"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "startup-school",
+    "title": "YC Startup School",
+    "url": "https://www.startupschool.org/",
+    "author": "Y Combinator",
+    "stage": [
+      "founder",
+      "problem",
+      "users",
+      "build"
+    ],
+    "type": "course",
+    "cost": "free",
+    "summary": "YC's free online course covering ideas, MVPs, talking to users, growth and fundraising, with weekly progress updates and a founder community.",
+    "tags": [
+      "yc",
+      "course",
+      "essential"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  },
+  {
+    "slug": "yc-essential-startup-advice",
+    "title": "YC's Essential Startup Advice",
+    "url": "https://www.ycombinator.com/library/4D-yc-s-essential-startup-advice",
+    "author": "Y Combinator",
+    "stage": [
+      "founder",
+      "build",
+      "launch"
+    ],
+    "type": "guide",
+    "cost": "free",
+    "summary": "The short list of advice YC partners repeat most: launch now, build something people want, do things that don't scale, and focus on a few metrics.",
+    "tags": [
+      "yc",
+      "essential",
+      "overview"
+    ],
+    "addedBy": "ramen",
+    "addedAt": "2026-09-24"
+  }
+]

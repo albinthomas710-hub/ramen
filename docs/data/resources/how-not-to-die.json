@@ -1,0 +1,19 @@
+{
+  "slug": "how-not-to-die",
+  "title": "How Not to Die",
+  "url": "https://paulgraham.com/die.html",
+  "author": "Paul Graham",
+  "stage": [
+    "launch",
+    "grow"
+  ],
+  "type": "essay",
+  "cost": "free",
+  "summary": "Most startups that die are not killed; they give up. If you can avoid dying you will probably succeed, so the first job is just to not give up.",
+  "tags": [
+    "pg",
+    "mindset"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

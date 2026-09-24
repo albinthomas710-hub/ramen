@@ -1,0 +1,18 @@
+{
+  "slug": "show-hn-guidelines",
+  "title": "Show HN guidelines",
+  "url": "https://news.ycombinator.com/showhn.html",
+  "author": "Hacker News",
+  "stage": [
+    "launch"
+  ],
+  "type": "guide",
+  "cost": "free",
+  "summary": "The rules for launching on Hacker News: show something people can actually try, keep the title plain, and be around to answer comments.",
+  "tags": [
+    "launch",
+    "hn"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

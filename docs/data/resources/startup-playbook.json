@@ -1,0 +1,21 @@
+{
+  "slug": "startup-playbook",
+  "title": "Startup Playbook",
+  "url": "https://playbook.samaltman.com/",
+  "author": "Sam Altman",
+  "stage": [
+    "founder",
+    "problem",
+    "build",
+    "grow"
+  ],
+  "type": "guide",
+  "cost": "free",
+  "summary": "A compact guide from YC's former president covering idea, product, team and execution, and growth. A good single-sitting overview of the whole journey.",
+  "tags": [
+    "yc",
+    "overview"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

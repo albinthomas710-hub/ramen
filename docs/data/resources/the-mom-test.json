@@ -1,0 +1,18 @@
+{
+  "slug": "the-mom-test",
+  "title": "The Mom Test",
+  "url": "https://www.momtestbook.com/",
+  "author": "Rob Fitzpatrick",
+  "stage": [
+    "users"
+  ],
+  "type": "book",
+  "cost": "paid",
+  "summary": "The best short book on customer conversations: talk about their life instead of your idea, ask about specifics in the past, and treat compliments as noise. Ramen's interview lab is built on it.",
+  "tags": [
+    "interviews",
+    "essential"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

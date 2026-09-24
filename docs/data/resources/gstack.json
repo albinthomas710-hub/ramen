@@ -1,0 +1,19 @@
+{
+  "slug": "gstack",
+  "title": "gstack",
+  "url": "https://github.com/garrytan/gstack",
+  "author": "Garry Tan",
+  "stage": [
+    "build"
+  ],
+  "type": "tool",
+  "cost": "free",
+  "summary": "Open-source Claude Code skills from YC's CEO that act as your virtual team: office hours, CEO and eng plan reviews, code review, QA and shipping.",
+  "tags": [
+    "ai-agents",
+    "open-source",
+    "claude-code"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

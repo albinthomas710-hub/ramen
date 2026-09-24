@@ -1,0 +1,19 @@
+{
+  "slug": "first-round-review",
+  "title": "First Round Review",
+  "url": "https://review.firstround.com/",
+  "author": "First Round Capital",
+  "stage": [
+    "build",
+    "grow"
+  ],
+  "type": "guide",
+  "cost": "free",
+  "summary": "Long-form tactical articles from operators on hiring, management, product and go-to-market. Very high signal for early teams.",
+  "tags": [
+    "tactics",
+    "management"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

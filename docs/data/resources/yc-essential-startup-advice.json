@@ -1,0 +1,21 @@
+{
+  "slug": "yc-essential-startup-advice",
+  "title": "YC's Essential Startup Advice",
+  "url": "https://www.ycombinator.com/library/4D-yc-s-essential-startup-advice",
+  "author": "Y Combinator",
+  "stage": [
+    "founder",
+    "build",
+    "launch"
+  ],
+  "type": "guide",
+  "cost": "free",
+  "summary": "The short list of advice YC partners repeat most: launch now, build something people want, do things that don't scale, and focus on a few metrics.",
+  "tags": [
+    "yc",
+    "essential",
+    "overview"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

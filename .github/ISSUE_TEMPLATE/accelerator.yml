@@ -1,0 +1,25 @@
+name: Suggest or correct an accelerator
+description: Add a programme to the accelerator directory, or fix outdated details.
+title: "[Accelerator] "
+labels: ["accelerator"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Programme name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official link
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Who it is for, format, and deal
+      description: Link to the official page for every fact. Don't guess numbers.
+    validations:
+      required: true

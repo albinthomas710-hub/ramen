@@ -1,0 +1,18 @@
+{
+  "slug": "yc-safe-documents",
+  "title": "YC SAFE financing documents",
+  "url": "https://www.ycombinator.com/documents",
+  "author": "Y Combinator",
+  "stage": [
+    "apply"
+  ],
+  "type": "template",
+  "cost": "free",
+  "summary": "The standard SAFE (simple agreement for future equity) documents most early-stage rounds use, with user guides explaining how they convert.",
+  "tags": [
+    "fundraising",
+    "legal"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

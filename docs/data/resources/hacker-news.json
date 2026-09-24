@@ -1,0 +1,19 @@
+{
+  "slug": "hacker-news",
+  "title": "Hacker News",
+  "url": "https://news.ycombinator.com/",
+  "author": "Y Combinator",
+  "stage": [
+    "problem",
+    "launch"
+  ],
+  "type": "community",
+  "cost": "free",
+  "summary": "The forum where many technical founders read, argue and launch. Search it for complaints in your market and to see what builders care about.",
+  "tags": [
+    "community",
+    "research"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

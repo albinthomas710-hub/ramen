@@ -1,0 +1,18 @@
+{
+  "slug": "yc-requests-for-startups",
+  "title": "YC Requests for Startups",
+  "url": "https://www.ycombinator.com/rfs",
+  "author": "Y Combinator",
+  "stage": [
+    "problem"
+  ],
+  "type": "guide",
+  "cost": "free",
+  "summary": "The problem areas YC partners most want founders to work on, with an explanation of each. Useful for seeing where the smartest investors think the future is.",
+  "tags": [
+    "yc",
+    "ideas"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

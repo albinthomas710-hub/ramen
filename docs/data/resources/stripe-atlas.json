@@ -1,0 +1,20 @@
+{
+  "slug": "stripe-atlas",
+  "title": "Stripe Atlas",
+  "url": "https://stripe.com/atlas",
+  "author": "Stripe",
+  "stage": [
+    "apply",
+    "build"
+  ],
+  "type": "tool",
+  "cost": "paid",
+  "summary": "Incorporate a US Delaware C-corp from anywhere in the world, the standard structure US investors and accelerators expect.",
+  "tags": [
+    "legal",
+    "incorporation",
+    "international"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

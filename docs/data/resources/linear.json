@@ -1,0 +1,17 @@
+{
+  "slug": "linear",
+  "title": "Linear",
+  "url": "https://linear.app/",
+  "author": "Linear",
+  "stage": [
+    "build"
+  ],
+  "type": "tool",
+  "cost": "freemium",
+  "summary": "Fast issue tracker for planning and shipping in weekly cycles. The free plan is enough for a small team.",
+  "tags": [
+    "planning"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

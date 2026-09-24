@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-pages",
+  "title": "Cloudflare Pages",
+  "url": "https://pages.cloudflare.com/",
+  "author": "Cloudflare",
+  "stage": [
+    "build",
+    "launch"
+  ],
+  "type": "tool",
+  "cost": "freemium",
+  "summary": "Free hosting for static sites and front-end apps, with serverless functions when you need a little backend.",
+  "tags": [
+    "hosting",
+    "free-tier"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

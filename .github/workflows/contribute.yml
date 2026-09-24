@@ -1,0 +1,54 @@
+name: Resource from issue
+
+# When a maintainer adds the `approved` label to a "[Resource]" issue, turn it
+# into docs/data/resources/<slug>.json and open a pull request. Invalid
+# submissions get a comment explaining what to fix.
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  add-resource:
+    if: github.event.label.name == 'approved' && contains(github.event.issue.labels.*.name, 'resource')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build the resource file
+        id: build
+        run: node scripts/issue-to-resource.mjs
+
+      - name: Validate all data
+        run: node scripts/validate-data.mjs
+
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SLUG: ${{ steps.build.outputs.slug }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          branch="resource/${SLUG}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add docs/data/resources docs/data/resources.index.json
+          git commit -m "Add resource: ${SLUG} (closes #${ISSUE})"
+          git push --force origin "$branch"
+          gh pr create --title "Add resource: ${SLUG}" --body "Adds the resource proposed in #${ISSUE}. Closes #${ISSUE}." --head "$branch" --base "${{ github.event.repository.default_branch }}"
+
+      - name: Explain what to fix
+        if: failure() && hashFiles('issue-errors.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: gh issue comment "$ISSUE" --body-file issue-errors.md

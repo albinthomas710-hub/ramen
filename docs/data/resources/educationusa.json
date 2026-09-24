@@ -1,0 +1,19 @@
+{
+  "slug": "educationusa",
+  "title": "EducationUSA",
+  "url": "https://educationusa.state.gov/",
+  "author": "U.S. Department of State",
+  "stage": [
+    "founder"
+  ],
+  "type": "guide",
+  "cost": "free",
+  "summary": "The U.S. government's free advising network for international students applying to American universities, with advising centres in most countries.",
+  "tags": [
+    "university",
+    "international",
+    "students"
+  ],
+  "addedBy": "ramen",
+  "addedAt": "2026-09-24"
+}

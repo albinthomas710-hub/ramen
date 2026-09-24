@@ -1,0 +1,144 @@
+[
+  {
+    "id": "founder",
+    "title": "Become a founder",
+    "goal": "Decide you are doing this, and set up the habits that keep you going when it gets hard.",
+    "why": "Most startups die because the founders give up, not because they are killed. Determination beats intelligence, and a weekly rhythm beats bursts of motivation.",
+    "gates": [
+      { "id": "founder-story", "label": "Wrote down, in two sentences, why you and why now", "kind": "manual", "help": "Put it in the one-liner on the My data page. You will reuse it in every application." },
+      { "id": "cofounder-decision", "label": "Decided on your co-founder situation: found one, searching (YC Co-Founder Matching), or going solo on purpose", "kind": "manual" },
+      { "id": "first-weekly", "label": "Did your first weekly check-in", "kind": "weekly", "min": 1, "help": "Every week: what you committed to, what you did, what you learned." },
+      { "id": "personal-library", "label": "Saved 3 resources that matter to you", "kind": "resources", "min": 3 }
+    ],
+    "reading": ["before-the-startup", "what-youll-wish-youd-known", "a-students-guide-to-startups", "why-to-not-not-start-a-startup", "relentlessly-resourceful", "the-anatomy-of-determination", "startup-playbook", "yc-cofounder-matching"],
+    "tools": [
+      { "route": "#/weekly", "label": "Weekly check-in" },
+      { "route": "#/library", "label": "Resource library" }
+    ],
+    "deaths": [
+      "Waiting to feel ready, or for the perfect idea, co-founder or degree.",
+      "Treating the startup as a hobby you work on when you feel like it.",
+      "Splitting equity or roles without talking it through openly."
+    ]
+  },
+  {
+    "id": "problem",
+    "title": "Find a hair-on-fire problem",
+    "goal": "Find a specific problem that specific people have badly enough to go looking for a fix.",
+    "why": "The best startup ideas are noticed, not brainstormed. A small group that desperately needs something beats a huge group that mildly wants it.",
+    "gates": [
+      { "id": "office-hours-1", "label": "Ran an office hours session on your idea", "kind": "officeHours", "min": 1 },
+      { "id": "evidence-collected", "label": "Collected at least 20 real complaints about the problem (Hairfire, forums, reviews)", "kind": "manual", "help": "Real posts by real practitioners, not your guesses. Hairfire can mine them for you." },
+      { "id": "named-buyer", "label": "Can name the specific person who has this problem, their job title, and what it costs them", "kind": "manual" }
+    ],
+    "reading": ["how-to-get-startup-ideas", "organic-startup-ideas", "schlep-blindness", "yc-requests-for-startups", "hairfire", "yc-startup-directory"],
+    "tools": [
+      { "route": "#/office-hours", "label": "Office hours" },
+      { "route": "#/ideas", "label": "Idea lab" }
+    ],
+    "deaths": [
+      "A solution in search of a problem: \"I want to build an AI app\".",
+      "Tarpit ideas that sound great and everyone has tried (social apps for friends, restaurant discovery).",
+      "Picking a problem nobody you know has, so you can never talk to users."
+    ]
+  },
+  {
+    "id": "users",
+    "title": "Talk to users",
+    "goal": "Prove, with conversations and commitments, that the problem is real and people want it fixed.",
+    "why": "Interest is not demand. Compliments are free. Time, reputation and money are the only signals that count.",
+    "gates": [
+      { "id": "ten-interviews", "label": "Logged 10 customer interviews", "kind": "interviews", "min": 10 },
+      { "id": "three-commitments", "label": "Got 3 real commitments: time, reputation (an intro) or money (a pre-order or pilot)", "kind": "commitments", "min": 3 },
+      { "id": "five-quotes", "label": "Captured 5 verbatim pain quotes", "kind": "painQuotes", "min": 5 }
+    ],
+    "reading": ["the-mom-test", "do-things-that-dont-scale", "product-market-fit-marc-andreessen", "startup-school"],
+    "tools": [{ "route": "#/interviews", "label": "Talk to users lab" }],
+    "deaths": [
+      "Pitching instead of listening, then counting the compliments as validation.",
+      "Surveys instead of conversations.",
+      "Stopping after five friendly interviews."
+    ]
+  },
+  {
+    "id": "build",
+    "title": "Build the smallest thing",
+    "goal": "Ship the narrowest version that a real user gets value from, in weeks, not months.",
+    "why": "You learn more from one real user touching your product than from a month of planning. AI coding agents make a v1 possible for a solo founder in days.",
+    "gates": [
+      { "id": "shipped-v1", "label": "Shipped v1 to at least one real user within 4 weeks of starting to build", "kind": "manual" },
+      { "id": "tracking-metric", "label": "Chose one key metric and logged your first week", "kind": "metricEntries", "min": 1 },
+      { "id": "watched-user", "label": "Watched a user use it without helping, and wrote down what surprised you", "kind": "manual" }
+    ],
+    "reading": ["yc-essential-startup-advice", "gstack", "claude-code-docs", "google-ai-studio", "github-pages", "posthog"],
+    "tools": [
+      { "route": "#/kit", "label": "Founder agent kit" },
+      { "route": "#/growth", "label": "Metric tracker" }
+    ],
+    "deaths": [
+      "Building the full platform before anyone can use a small part of it.",
+      "Polishing in private for months.",
+      "Choosing a stack you cannot maintain alone."
+    ]
+  },
+  {
+    "id": "launch",
+    "title": "Launch",
+    "goal": "Put it in front of the people you interviewed, then in public, and get your first real users.",
+    "why": "Launch early. Your first launch is not your big moment; it is the start of the feedback loop.",
+    "gates": [
+      { "id": "launched-publicly", "label": "Launched publicly (Show HN, a community your users are in, or Product Hunt)", "kind": "manual" },
+      { "id": "ten-users", "label": "Reached 10 users or customers on your key metric", "kind": "metricLatest", "min": 10 },
+      { "id": "four-weeks-data", "label": "Logged 4 weeks of your key metric", "kind": "metricEntries", "min": 4 }
+    ],
+    "reading": ["show-hn-guidelines", "product-hunt-launch-guide", "hacker-news", "indie-hackers", "startup-mistakes", "how-not-to-die"],
+    "tools": [{ "route": "#/growth", "label": "Metric tracker" }],
+    "deaths": [
+      "Launching once, getting little attention, and giving up.",
+      "Launching to the wrong audience (other founders instead of your users).",
+      "Hiding from feedback because it hurts."
+    ]
+  },
+  {
+    "id": "grow",
+    "title": "Grow",
+    "goal": "Grow 5-7% a week and stay default alive.",
+    "why": "A startup is a company designed to grow fast. A weekly growth target tells you what to work on, and knowing you are default alive tells you how long you have.",
+    "gates": [
+      { "id": "growth-bar", "label": "Averaged 5%+ weekly growth over 4 weeks", "kind": "growth", "weeks": 4, "rate": 0.05 },
+      { "id": "knows-survival", "label": "Know whether you are default alive or default dead", "kind": "finance" },
+      { "id": "eight-weeklies", "label": "Did 8 weekly check-ins", "kind": "weekly", "min": 8 }
+    ],
+    "reading": ["startup-equals-growth", "default-alive-or-default-dead", "ramen-profitable", "superhuman-pmf-engine", "lennys-newsletter", "first-round-review", "high-growth-handbook", "founder-mode"],
+    "tools": [
+      { "route": "#/growth", "label": "Growth and default alive" },
+      { "route": "#/weekly", "label": "Weekly check-in" }
+    ],
+    "deaths": [
+      "Vanity metrics: sign-ups instead of active or paying users.",
+      "Growth hacks that bring users who never come back.",
+      "Not knowing how many months of money are left."
+    ]
+  },
+  {
+    "id": "apply",
+    "title": "Apply and raise",
+    "goal": "Tell your story with real numbers and apply to the accelerators that fit you.",
+    "why": "Partners read hundreds of applications a day. Plain, specific answers backed by the evidence you collected at every earlier stage stand out.",
+    "gates": [
+      { "id": "application-drafted", "label": "Drafted every application answer", "kind": "application" },
+      { "id": "founder-video", "label": "Recorded a one-minute founder video", "kind": "manual" },
+      { "id": "harsh-review", "label": "Got a harsh review of your application from two people who have started companies", "kind": "manual" }
+    ],
+    "reading": ["yc-apply", "how-to-raise-money", "how-to-convince-investors", "sequoia-business-plan", "yc-safe-documents", "stripe-atlas", "a16z-speedrun", "holloway-equity-guide"],
+    "tools": [
+      { "route": "#/apply", "label": "Application studio" },
+      { "route": "#/accelerators", "label": "Accelerator directory" }
+    ],
+    "deaths": [
+      "Buzzwords instead of numbers and names.",
+      "Waiting to apply until everything is perfect. You can apply with an idea.",
+      "Letting fundraising replace talking to users and building."
+    ]
+  }
+]
