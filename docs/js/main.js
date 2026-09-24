@@ -4,9 +4,11 @@
  */
 
 import { APP_NAME } from "./config.js";
+import { demoWorkspace, isEmptyWorkspace } from "./demo.js";
 import { el, replace } from "./render.js";
 import { parseRoute } from "./router.js";
 import { browserStorage, createStore } from "./store.js";
+import { today } from "./workspace.js";
 import { renderApply } from "./views/apply.js";
 import { renderData } from "./views/data.js";
 import { renderGrowth } from "./views/growth.js";
@@ -31,7 +33,7 @@ import { renderWeekly } from "./views/weekly.js";
 /** @type {Record<string, {title: string, nav: string, render: (app: App, param: string) => HTMLElement}>} */
 const VIEWS = {
   home: { title: "Today", nav: "home", render: (app) => renderToday(app) },
-  radar: { title: "Pain radar", nav: "radar", render: (app) => renderRadar(app) },
+  radar: { title: "Pain radar", nav: "radar", render: (app, param) => renderRadar(app, param) },
   pipeline: { title: "Pipeline", nav: "pipeline", render: (app) => renderPipeline(app) },
   lead: { title: "Person", nav: "pipeline", render: (app, param) => renderLead(app, param) },
   outreach: { title: "Outreach", nav: "outreach", render: (app, param) => renderOutreach(app, param) },
@@ -112,6 +114,15 @@ async function boot() {
    */
   const render = (keepScroll) => {
     const route = parseRoute(location.hash);
+    if (route.name === "demo") {
+      // Load the example founder only into an empty workspace, never over real work.
+      if (isEmptyWorkspace(app.ws)) {
+        app.ws = demoWorkspace(today());
+        app.persist();
+      }
+      location.replace(route.param === "home" ? "#/" : `#/${route.param}`);
+      return;
+    }
     const view = VIEWS[route.name] ?? VIEWS.home;
     const scroll = globalThis.scrollY;
     replace(main, view.render(app, route.param));

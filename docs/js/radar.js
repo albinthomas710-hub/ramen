@@ -83,6 +83,27 @@ function safeCodePoint(code) {
 }
 
 /**
+ * Strip issue-template boilerplate from a GitHub issue body so the person's
+ * own words come first: HTML comments, headings, checkbox lines, images,
+ * code fences and blank-line runs.
+ * @param {string} body
+ * @returns {string}
+ */
+export function cleanIssueBody(body) {
+  return body
+    .replace(/\r\n/g, "\n")
+    .replace(/<!--[\s\S]*?-->/g, "")
+    .replace(/```[\s\S]*?```/g, "")
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, "")
+    .split("\n")
+    .map((line) => line.trim())
+    .filter((line) => line && !/^#{1,6}\s/.test(line) && !/^[-*]\s*\[[ xX]\]/.test(line) && !/^(_No response_|N\/A|none)$/i.test(line))
+    .join("\n")
+    .replace(/\*\*([^*]+)\*\*/g, "$1")
+    .trim();
+}
+
+/**
  * @param {string} text
  * @returns {string}
  */
@@ -228,7 +249,7 @@ export function parseGh(payload) {
     const user = rec(it.user);
     const login = s(user.login);
     const title = s(it.title);
-    const text = clip(s(it.body).replace(/\r\n/g, "\n"));
+    const text = clip(cleanIssueBody(s(it.body)));
     const repo = url.split("/").slice(3, 5).join("/");
     return [
       {

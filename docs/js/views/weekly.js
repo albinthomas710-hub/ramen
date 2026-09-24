@@ -28,6 +28,27 @@ function upsert(app, u) {
 }
 
 /**
+ * `text` cut on a word boundary (with "…") so it fits `maxWidth` pixels in the
+ * context's current font. Character limits can't do this: widths vary by font.
+ * @param {CanvasRenderingContext2D} ctx
+ * @param {string} text
+ * @param {number} maxWidth
+ * @returns {string}
+ */
+function fitWidth(ctx, text, maxWidth) {
+  if (ctx.measureText(text).width <= maxWidth) return text;
+  const words = text.split(" ");
+  while (words.length > 1) {
+    words.pop();
+    const candidate = `${words.join(" ").replace(/[\s,.;:·-]+$/, "")}…`;
+    if (ctx.measureText(candidate).width <= maxWidth) return candidate;
+  }
+  let cut = text;
+  while (cut.length > 1 && ctx.measureText(`${cut}…`).width > maxWidth) cut = cut.slice(0, -1);
+  return `${cut}…`;
+}
+
+/**
  * Draw the card on a canvas. Colours are fixed (the image is shared outside
  * the app, so it must not depend on the viewer's theme).
  * @param {HTMLCanvasElement} canvas
@@ -39,6 +60,7 @@ function drawCard(canvas, m) {
   if (!ctx) return;
   const W = CARD_WIDTH;
   const H = CARD_HEIGHT;
+  const textWidth = W - 140;
   ctx.fillStyle = "#f7f2e9";
   ctx.fillRect(0, 0, W, H);
   ctx.fillStyle = "#b4441b";
@@ -48,10 +70,10 @@ function drawCard(canvas, m) {
   ctx.fillText(m.eyebrow, 70, 90);
   ctx.fillStyle = "#1f1a15";
   ctx.font = "700 60px Fraunces, Georgia, serif";
-  ctx.fillText(m.title, 70, 165);
+  ctx.fillText(fitWidth(ctx, m.title, textWidth), 70, 165);
   ctx.fillStyle = "#655c51";
   ctx.font = "400 30px 'IBM Plex Sans', sans-serif";
-  ctx.fillText(m.subtitle, 70, 215);
+  ctx.fillText(fitWidth(ctx, m.subtitle, textWidth), 70, 215);
   const colW = (W - 140) / m.stats.length;
   m.stats.forEach((s, i) => {
     const x = 70 + i * colW;
@@ -65,14 +87,14 @@ function drawCard(canvas, m) {
   if (m.highlight) {
     ctx.fillStyle = "#1f1a15";
     ctx.font = "italic 400 30px 'IBM Plex Sans', sans-serif";
-    ctx.fillText(m.highlight, 70, 480);
+    ctx.fillText(fitWidth(ctx, m.highlight, textWidth), 70, 480);
   }
   ctx.fillStyle = "#b4441b";
   ctx.font = "600 32px 'IBM Plex Sans', sans-serif";
   ctx.fillText(m.streak, 70, 575);
   ctx.fillStyle = "#655c51";
   ctx.font = "400 22px 'IBM Plex Mono', monospace";
-  ctx.fillText(m.footer, 70, 625);
+  ctx.fillText(fitWidth(ctx, m.footer, textWidth), 70, 625);
 }
 
 /**
@@ -210,7 +232,7 @@ function publishSection(app, u, streakWeeks) {
   });
 
   const title = `Week ${weekInSeason(u.week) || u.week}: ${f.name || "founder"}${f.company ? ` (${f.company})` : ""}: ${u.reachOuts} reach-outs, ${u.conversations} conversations, ${u.commitments} commitments`;
-  const thread = discussionUrl(REPO, "weekly-updates", title, md);
+  const thread = discussionUrl(REPO, "show-and-tell", title, md);
   const threadLink = thread ? link(thread, "2. Post to the season thread", "button") : null;
 
   const canvas = /** @type {HTMLCanvasElement} */ (el("canvas", { class: "card-canvas", "aria-label": "Shareable weekly card" }));

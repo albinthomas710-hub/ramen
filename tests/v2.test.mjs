@@ -293,3 +293,35 @@ test("v1 backups import into v2 without losing check-ins", () => {
   assert.equal(leads[0].stage, "found");
   assert.equal(leads[0].history.length, 1);
 });
+
+test("demo workspace is realistic, current and never overwrites real work", async () => {
+  const { demoWorkspace, isDemo, isEmptyWorkspace } = await import("../docs/js/demo.js");
+  const ws = demoWorkspace("2026-10-14");
+  assert.equal(isDemo(ws), true);
+  assert.equal(isEmptyWorkspace(ws), false);
+  assert.equal(isEmptyWorkspace(emptyWorkspace()), true);
+  assert.equal(streak(ws.updates, "2026-10-14").weeks, 4, "four weekly updates including this week");
+  const f = totalFunnel(ws.leads);
+  assert.equal(f.paid, 2);
+  assert.equal(f.revenue, 20);
+  assert.ok(f.reachOuts >= 10);
+  assert.ok(ws.leads.every((l) => !l.sourceUrl), "demo people have no real links");
+  const roundTrip = normalizeWorkspace(JSON.parse(JSON.stringify(ws)));
+  assert.equal(roundTrip.leads.length, ws.leads.length, "demo data survives export/import validation");
+  assert.equal(roundTrip.mockInterviews.length, 1);
+});
+
+test("router supports demo and shareable radar links", async () => {
+  const { parseRoute } = await import("../docs/js/router.js");
+  assert.deepEqual(parseRoute("#/demo"), { name: "demo", param: "home" });
+  assert.deepEqual(parseRoute("#/demo/pipeline"), { name: "demo", param: "pipeline" });
+  assert.deepEqual(parseRoute("#/demo/demo"), { name: "demo", param: "home" });
+  assert.deepEqual(parseRoute("#/radar/Late-Invoices"), { name: "radar", param: "late-invoices" });
+  assert.deepEqual(parseRoute("#/radar/<script>"), { name: "radar", param: "" });
+});
+
+test("GitHub issue bodies lose template boilerplate, keep the person's words", async () => {
+  const { cleanIssueBody } = await import("../docs/js/radar.js");
+  const body = "<!-- Please fill this in -->\r\n### Verified feature request does not already exist?\r\n\r\n- [X] I have searched and found no existing issue\r\n\r\n### 💻\r\n\r\n- [ ] Would you like to implement this feature?\r\n\r\n### Pitch\r\n\r\nI **manually** copy receipts every week and it's tedious.\r\n\r\n![img](https://x/y.png)\r\n```\ncode\n```\n_No response_";
+  assert.equal(cleanIssueBody(body), "I manually copy receipts every week and it's tedious.");
+});

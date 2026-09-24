@@ -8,6 +8,7 @@ import { currentStage, evaluateJourney } from "../journey.js";
 import { STAGE_LABELS, dueLeads, moveLead, weekFunnel } from "../pipeline.js";
 import { button, el, field, input, meter, plural, select } from "../render.js";
 import { freezesLeft, seasonOf, streak, weekInSeason } from "../weekly.js";
+import { isDemo } from "../demo.js";
 import { today } from "../workspace.js";
 import { COUNTRIES, empty, pageHeader, section } from "./ui.js";
 
@@ -43,7 +44,7 @@ function welcome(app) {
       "Ramen is a weekly loop: find people in pain, reach them, talk, get commitments and payments, then post your numbers in public every Monday. Everything stays in this browser.",
     ),
     el("div", { class: "form-grid" }, field("Your name", name), field("Age", age, "Used only to match programs you qualify for"), field("Country", country)),
-    go,
+    el("div", { class: "row-actions" }, go, el("a", { href: "#/demo", class: "button ghost" }, "Or explore with demo data first")),
   );
 }
 
@@ -148,6 +149,9 @@ export function renderToday(app) {
     {},
     pageHeader(eyebrow, title, "Progress here means people reached, conversations held, and money committed. Not features built."),
     started ? null : welcome(app),
+    isDemo(app.ws)
+      ? el("p", { class: "callout grade-slow" }, "You're exploring demo data: a fictional founder four weeks into a season. When you're ready, ", el("a", { href: "#/data" }, "delete it on My data"), " and start your own.")
+      : null,
     section(
       "Today",
       el("div", { class: "daily" }, el("span", {}, `Reach-outs today: ${reachedToday} of ${DAILY_REACH_GOAL}`), meter(reachedToday / DAILY_REACH_GOAL, "Daily reach-outs")),

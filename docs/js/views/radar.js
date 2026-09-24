@@ -96,9 +96,13 @@ function manualAdd(app) {
 
 /**
  * @param {App} app
+ * @param {string} [param] topic slug from a shareable link (#/radar/late-invoices)
  * @returns {HTMLElement}
  */
-export function renderRadar(app) {
+export function renderRadar(app, param = "") {
+  const linked = param.replace(/-/g, " ").trim();
+  const autoRun = Boolean(linked) && linked !== state.topic;
+  if (autoRun) state.topic = linked;
   const results = el("div", { class: "signals" });
   const status = statusLine();
 
@@ -157,6 +161,7 @@ export function renderRadar(app) {
   });
 
   draw();
+  if (autoRun) queueMicrotask(run);
   return el(
     "div",
     {},

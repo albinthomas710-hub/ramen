@@ -18,5 +18,4 @@ Deferred during the gstack CEO review (2026-09-24). Each one is a good first iss
 ## Found while building v2
 
 - [ ] Verify with a logged-in GitHub account that `new/main?filename=&value=` and `discussions/new?category=&title=&body=` prefill as expected. If not, the Copy markdown fallback already works.
-- [ ] Create the `weekly-updates` Discussions category in the Ramen repo before season 1 starts (2026-09-28).
 - [ ] Reddit blocks browser apps. Consider a "paste a Reddit thread" importer that scores pasted text locally.

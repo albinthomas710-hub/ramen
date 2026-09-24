@@ -86,4 +86,4 @@ tests/          node:test tests for every pure module
 - Settings → Pages: deploy from branch `main`, folder `/docs`.
 - Settings → Actions → General: allow GitHub Actions to create pull requests (needed by `contribute.yml`).
 - Create the labels `resource`, `opportunity` and `approved`.
-- Enable Discussions and create a `weekly-updates` category for the season threads.
+- Enable Discussions. Weekly updates post to the default "Show and tell" category, so no extra setup is needed.

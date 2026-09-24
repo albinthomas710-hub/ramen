@@ -1,7 +1,9 @@
 /**
  * Hash routing: "#/radar" -> {name: "radar", param: ""},
  * "#/stage/users" -> {name: "stage", param: "users"},
- * "#/log/owner/repo" -> {name: "log", param: "owner/repo"}.
+ * "#/log/owner/repo" -> {name: "log", param: "owner/repo"},
+ * "#/radar/late-invoices" -> {name: "radar", param: "late-invoices"} (auto-search),
+ * "#/demo/pipeline" -> {name: "demo", param: "pipeline"} (load demo data, then go there).
  */
 
 export const ROUTE_NAMES = Object.freeze([
@@ -22,6 +24,7 @@ export const ROUTE_NAMES = Object.freeze([
   "kit",
   "data",
   "log",
+  "demo",
 ]);
 
 /**
@@ -42,6 +45,8 @@ export function parseRoute(hash) {
     return { name, param: /^[A-Za-z0-9-]{1,39}\/[A-Za-z0-9._-]{1,100}$/.test(repo) ? repo : "" };
   }
   const param = rest[0] ?? "";
+  if (name === "demo") return { name, param: ROUTE_NAMES.includes(param) && param !== "demo" ? param : "home" };
+  if (name === "radar") return { name, param: /^[a-z0-9-]{1,60}$/i.test(param) ? param.toLowerCase() : "" };
   if (name === "stage" || name === "lead" || name === "outreach") {
     return { name, param: /^[A-Za-z0-9-]{1,64}$/.test(param) ? param : "" };
   }
