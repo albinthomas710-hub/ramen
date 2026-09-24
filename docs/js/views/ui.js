@@ -14,8 +14,8 @@ import { button, copyText, el, link, replace, setStatus, statusLine, textarea } 
  * @typedef {import("../library.js").PublicResource} PublicResource
  * @typedef {import("../library.js").LibraryItem} LibraryItem
  * @typedef {import("../ycapp.js").AppQuestion} AppQuestion
- * @typedef {{id: string, name: string, url: string, focus: string, format: string, deal: string, tip?: string, notes?: string}} Accelerator
- * @typedef {{journey: Stage[], resources: PublicResource[], questions: AppQuestion[], accelerators: Accelerator[]}} AppData
+ * @typedef {{journey: Stage[], resources: PublicResource[], questions: AppQuestion[],
+ *   opportunities: import("../opportunities.js").Opportunity[], interview: import("../mockinterview.js").InterviewQuestion[]}} AppData
  * @typedef {{
  *   ws: Workspace,
  *   data: AppData,
@@ -185,3 +185,33 @@ export function copyButton(labelText, getText) {
 export function empty(text) {
   return el("p", { class: "empty" }, text);
 }
+
+/** Country choices for eligibility matching ([ISO code, name]). "XX" = other. */
+/** @type {Array<[string, string]>} */
+export const COUNTRIES = [
+  ["", "Choose…"],
+  ["IN", "India"],
+  ["US", "United States"],
+  ["CA", "Canada"],
+  ["GB", "United Kingdom"],
+  ["AU", "Australia"],
+  ["SG", "Singapore"],
+  ["AE", "United Arab Emirates"],
+  ["PK", "Pakistan"],
+  ["BD", "Bangladesh"],
+  ["LK", "Sri Lanka"],
+  ["NP", "Nepal"],
+  ["ID", "Indonesia"],
+  ["PH", "Philippines"],
+  ["VN", "Vietnam"],
+  ["NG", "Nigeria"],
+  ["KE", "Kenya"],
+  ["EG", "Egypt"],
+  ["ZA", "South Africa"],
+  ["BR", "Brazil"],
+  ["MX", "Mexico"],
+  ["DE", "Germany"],
+  ["FR", "France"],
+  ["ES", "Spain"],
+  ["XX", "Another country"],
+];

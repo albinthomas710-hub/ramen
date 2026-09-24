@@ -1,0 +1,20 @@
+{
+  "id": "antler",
+  "name": "Antler",
+  "url": "https://www.antler.co/",
+  "kind": "accelerator",
+  "summary": "A residency where you meet co-founders, validate ideas and pitch for investment, in many countries including India.",
+  "amount": "See your location's terms",
+  "ageMin": null,
+  "ageMax": null,
+  "countries": [
+    "any"
+  ],
+  "stages": [
+    "idea"
+  ],
+  "cadence": "Cohorts by city",
+  "eligibility": "Individuals before they have a co-founder or idea.",
+  "sourceUrl": "https://www.antler.co/",
+  "verifiedAt": "2026-09-24"
+}

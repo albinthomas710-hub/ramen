@@ -1,0 +1,23 @@
+{
+  "id": "thiel-fellowship",
+  "name": "Thiel Fellowship",
+  "url": "https://thielfellowship.org/",
+  "kind": "fellowship",
+  "summary": "$250K over two years, with no equity taken, for young people who build instead of going to college.",
+  "amount": "$250K over 2 years, no equity",
+  "ageMin": null,
+  "ageMax": 22,
+  "countries": [
+    "any"
+  ],
+  "stages": [
+    "idea",
+    "building",
+    "launched",
+    "revenue"
+  ],
+  "cadence": "Rolling",
+  "eligibility": "Age 22 or under, no degree, and you must drop out of school to accept. You can apply alone.",
+  "sourceUrl": "https://thielfellowship.org/faq",
+  "verifiedAt": "2026-09-24"
+}

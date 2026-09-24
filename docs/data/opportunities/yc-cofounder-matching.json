@@ -1,0 +1,21 @@
+{
+  "id": "yc-cofounder-matching",
+  "name": "YC Co-Founder Matching",
+  "url": "https://www.ycombinator.com/cofounder-matching",
+  "kind": "community",
+  "summary": "Find a co-founder, especially a technical one. YC says a technical founder on the team is the biggest factor for getting an interview.",
+  "amount": "Free",
+  "ageMin": null,
+  "ageMax": null,
+  "countries": [
+    "any"
+  ],
+  "stages": [
+    "idea",
+    "building"
+  ],
+  "cadence": "Always open",
+  "eligibility": "Open to founders worldwide.",
+  "sourceUrl": "https://www.ycombinator.com/cofounder-matching",
+  "verifiedAt": "2026-09-24"
+}

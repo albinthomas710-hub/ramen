@@ -1,0 +1,22 @@
+{
+  "id": "techstars",
+  "name": "Techstars",
+  "url": "https://www.techstars.com/accelerators",
+  "kind": "accelerator",
+  "summary": "Mentorship-driven 3-month accelerators in many cities and sectors.",
+  "amount": "Varies by program",
+  "ageMin": null,
+  "ageMax": null,
+  "countries": [
+    "any"
+  ],
+  "stages": [
+    "building",
+    "launched",
+    "revenue"
+  ],
+  "cadence": "By program",
+  "eligibility": "Varies by program; pick the one whose sector and mentors fit.",
+  "sourceUrl": "https://www.techstars.com/accelerators",
+  "verifiedAt": "2026-09-24"
+}

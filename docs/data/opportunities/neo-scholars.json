@@ -1,0 +1,23 @@
+{
+  "id": "neo-scholars",
+  "name": "Neo Scholars",
+  "url": "https://neo.com/scholars",
+  "kind": "fellowship",
+  "summary": "A community and mentorship program for exceptional technical university students.",
+  "amount": "Mentorship and community (see site)",
+  "ageMin": null,
+  "ageMax": null,
+  "countries": [
+    "US",
+    "CA"
+  ],
+  "stages": [
+    "idea",
+    "building",
+    "launched"
+  ],
+  "cadence": "Yearly",
+  "eligibility": "Undergraduates, mainly in the US and Canada. The technical assessment and references matter most.",
+  "sourceUrl": "https://neo.com/scholars",
+  "verifiedAt": "2026-09-24"
+}

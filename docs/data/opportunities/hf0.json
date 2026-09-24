@@ -1,0 +1,22 @@
+{
+  "id": "hf0",
+  "name": "HF0",
+  "url": "https://www.hf0.com/",
+  "kind": "accelerator",
+  "summary": "A residency in San Francisco where founders live and build together. Very selective.",
+  "amount": "See the official site",
+  "ageMin": null,
+  "ageMax": null,
+  "countries": [
+    "any"
+  ],
+  "stages": [
+    "building",
+    "launched",
+    "revenue"
+  ],
+  "cadence": "Cohorts",
+  "eligibility": "Exceptional and repeat founders with a record of shipping.",
+  "sourceUrl": "https://www.hf0.com/",
+  "verifiedAt": "2026-09-24"
+}

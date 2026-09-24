@@ -1,0 +1,22 @@
+{
+  "id": "sequoia-arc",
+  "name": "Sequoia Arc",
+  "url": "https://www.sequoiacap.com/arc/",
+  "kind": "accelerator",
+  "summary": "Sequoia's program for outlier founders at pre-seed and seed.",
+  "amount": "See the official site",
+  "ageMin": null,
+  "ageMax": null,
+  "countries": [
+    "any"
+  ],
+  "stages": [
+    "idea",
+    "building",
+    "launched"
+  ],
+  "cadence": "Twice-a-year open call",
+  "eligibility": "Pre-seed and seed founders. Sequoia publishes few criteria, so read the call carefully.",
+  "sourceUrl": "https://www.sequoiacap.com/arc/",
+  "verifiedAt": "2026-09-24"
+}

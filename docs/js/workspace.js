@@ -6,7 +6,10 @@
  * unknown fields are dropped, strings are capped and bad records are skipped.
  */
 
-export const WORKSPACE_VERSION = 1;
+export const WORKSPACE_VERSION = 2;
+/** Pipeline stages, in order. "lost" is off to the side. */
+export const LEAD_STAGES = Object.freeze(["found", "contacted", "replied", "talked", "committed", "paid", "lost"]);
+export const CHANNELS = Object.freeze(["reply", "dm", "email", "linkedin", "x", "whatsapp", "call", "in-person", "other"]);
 export const STAGE_IDS = Object.freeze(["founder", "problem", "users", "build", "launch", "grow", "apply"]);
 export const RESOURCE_TYPES = Object.freeze([
   "essay",
@@ -39,12 +42,23 @@ const LONG = 8000;
  * @typedef {{verdict: string, pushbacks: Array<{question: string, critique: string}>, assignment: string, wedge: string}} Diagnosis
  * @typedef {{id: string, date: string, answers: Record<string, string>, diagnosis: Diagnosis | null}} OfficeHoursSession
  * @typedef {{answers: Record<string, string>, videoScript: string}} Application
- * @typedef {{id: string, week: string, commitments: string, done: string, learned: string}} WeeklyEntry
- * @typedef {{name: string, company: string, oneLiner: string}} Founder
+ * @typedef {{stage: string, date: string}} LeadEvent
+ * @typedef {{id: string, name: string, handle: string, channel: string, sourceUrl: string, quote: string, notes: string,
+ *   stage: string, nextActionAt: string, amount: number, createdAt: string, history: LeadEvent[],
+ *   conversations: Interview[]}} Lead
+ * @typedef {{id: string, week: string, frozen: boolean, metricValue: number, reachOuts: number, conversations: number,
+ *   commitments: number, revenue: number, did: string, learned: string, obstacle: string, goals: string[],
+ *   morale: number, publishedAt: string}} WeeklyUpdate
+ * @typedef {{role: "partner" | "founder", text: string}} Turn
+ * @typedef {{id: string, date: string, turns: Turn[], verdict: string, feedback: string}} MockInterview
+ * @typedef {{name: string, company: string, oneLiner: string, age: number, country: string, logRepo: string}} Founder
  * @typedef {{version: number, founder: Founder, checks: Record<string, boolean>, resources: PersonalResource[],
- *   interviews: Interview[], metric: Metric, finance: Finance, officeHours: OfficeHoursSession[],
- *   application: Application, weekly: WeeklyEntry[]}} Workspace
+ *   interviews: Interview[], leads: Lead[], updates: WeeklyUpdate[], mockInterviews: MockInterview[], metric: Metric,
+ *   finance: Finance, officeHours: OfficeHoursSession[], application: Application}} Workspace
  */
+
+/** "owner/repo" on GitHub. */
+export const REPO_PATTERN = /^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})\/[A-Za-z0-9._-]{1,100}$/;
 
 /**
  * A fresh, empty workspace.
@@ -53,15 +67,17 @@ const LONG = 8000;
 export function emptyWorkspace() {
   return {
     version: WORKSPACE_VERSION,
-    founder: { name: "", company: "", oneLiner: "" },
+    founder: { name: "", company: "", oneLiner: "", age: 0, country: "", logRepo: "" },
     checks: {},
     resources: [],
     interviews: [],
+    leads: [],
+    updates: [],
+    mockInterviews: [],
     metric: { name: "", unit: "", entries: [] },
     finance: { cash: 0, monthlyExpenses: 0, monthlyRevenue: 0, monthlyRevenueGrowth: 0 },
     officeHours: [],
     application: { answers: {}, videoScript: "" },
-    weekly: [],
   };
 }
 
@@ -216,7 +232,14 @@ export function normalizeWorkspace(raw) {
 
   return {
     ...base,
-    founder: { name: str(founder.name, SHORT), company: str(founder.company, SHORT), oneLiner: str(founder.oneLiner, 500) },
+    founder: {
+      name: str(founder.name, SHORT),
+      company: str(founder.company, SHORT),
+      oneLiner: str(founder.oneLiner, 500),
+      age: Math.max(0, Math.min(120, Math.round(num(founder.age)))),
+      country: /^[A-Z]{2}$/.test(str(founder.country, 2)) ? str(founder.country, 2) : "",
+      logRepo: REPO_PATTERN.test(str(founder.logRepo, 140)) ? str(founder.logRepo, 140) : "",
+    },
     checks,
     resources: list(data.resources)
       .map((r) => ({
@@ -233,18 +256,25 @@ export function normalizeWorkspace(raw) {
       }))
       .filter((r) => r.title && r.url),
     interviews: list(data.interviews)
-      .map((i) => ({
-        id: str(i.id, 64) || newId(),
-        date: isoDate(i.date) || today(),
-        person: str(i.person, SHORT),
-        role: str(i.role, SHORT),
-        company: str(i.company, SHORT),
-        notes: str(i.notes, LONG),
-        signals: pick(i.signals, SIGNALS),
-        commitment: COMMITMENTS.includes(str(i.commitment, 20)) ? str(i.commitment, 20) : "",
-        quotes: strings(i.quotes, 1000, 20),
-      }))
+      .map(interview)
       .filter((i) => i.person || i.notes),
+    leads: list(data.leads)
+      .map(lead)
+      .filter((l) => l.name || l.handle || l.sourceUrl),
+    updates: normalizeUpdates(data),
+    mockInterviews: list(data.mockInterviews)
+      .map((m) => ({
+        id: str(m.id, 64) || newId(),
+        date: isoDate(m.date) || today(),
+        turns: list(m.turns)
+          .map((t) => ({ role: /** @type {"founder" | "partner"} */ (t.role === "founder" ? "founder" : "partner"), text: str(t.text, LONG) }))
+          .filter((t) => t.text)
+          .slice(0, 80),
+        verdict: str(m.verdict, 20),
+        feedback: str(m.feedback, LONG),
+      }))
+      .filter((m) => m.turns.length > 0)
+      .slice(0, 50),
     metric: {
       name: str(metric.name, 80),
       unit: str(metric.unit, 40),
@@ -265,14 +295,115 @@ export function normalizeWorkspace(raw) {
       }))
       .filter((s) => Object.keys(s.answers).length > 0),
     application: { answers: answers(application.answers), videoScript: str(application.videoScript, LONG) },
-    weekly: list(data.weekly)
-      .map((w) => ({
-        id: str(w.id, 64) || newId(),
-        week: isoDate(w.week) || today(),
-        commitments: str(w.commitments, LONG),
-        done: str(w.done, LONG),
-        learned: str(w.learned, LONG),
-      }))
-      .filter((w) => w.commitments || w.done || w.learned),
+  };
+}
+
+/**
+ * @param {Record<string, unknown>} i
+ * @returns {Interview}
+ */
+function interview(i) {
+  return {
+    id: str(i.id, 64) || newId(),
+    date: isoDate(i.date) || today(),
+    person: str(i.person, SHORT),
+    role: str(i.role, SHORT),
+    company: str(i.company, SHORT),
+    notes: str(i.notes, LONG),
+    signals: pick(i.signals, SIGNALS),
+    commitment: COMMITMENTS.includes(str(i.commitment, 20)) ? str(i.commitment, 20) : "",
+    quotes: strings(i.quotes, 1000, 20),
+  };
+}
+
+/**
+ * @param {Record<string, unknown>} l
+ * @returns {Lead}
+ */
+function lead(l) {
+  const stage = LEAD_STAGES.includes(str(l.stage, 20)) ? str(l.stage, 20) : "found";
+  return {
+    id: str(l.id, 64) || newId(),
+    name: str(l.name, SHORT),
+    handle: str(l.handle, SHORT),
+    channel: CHANNELS.includes(str(l.channel, 20)) ? str(l.channel, 20) : "other",
+    sourceUrl: str(l.sourceUrl, 2000),
+    quote: str(l.quote, 2000),
+    notes: str(l.notes, LONG),
+    stage,
+    nextActionAt: isoDate(l.nextActionAt),
+    amount: Math.max(0, num(l.amount)),
+    createdAt: isoDate(l.createdAt) || today(),
+    history: list(l.history)
+      .map((h) => ({ stage: str(h.stage, 20), date: isoDate(h.date) }))
+      .filter((h) => LEAD_STAGES.includes(h.stage) && h.date)
+      .slice(0, 100),
+    conversations: list(l.conversations).map(interview).slice(0, 50),
+  };
+}
+
+/**
+ * Weekly updates. v1 exports stored a simpler "weekly" list; those entries
+ * are read as updates so a v1 backup imports without losing check-ins.
+ * @param {Record<string, unknown>} data
+ * @returns {WeeklyUpdate[]}
+ */
+function normalizeUpdates(data) {
+  /** @type {Map<string, WeeklyUpdate>} */
+  const byWeek = new Map();
+  for (const w of list(data.weekly)) {
+    const week = isoDate(w.week);
+    if (!week) continue;
+    byWeek.set(week, {
+      ...emptyUpdate(week),
+      did: str(w.done, LONG),
+      learned: str(w.learned, LONG),
+      goals: str(w.commitments, LONG).split("\n").map((g) => g.trim()).filter(Boolean).slice(0, 5),
+    });
+  }
+  for (const u of list(data.updates)) {
+    const week = isoDate(u.week);
+    if (!week) continue;
+    byWeek.set(week, {
+      id: str(u.id, 64) || newId(),
+      week,
+      frozen: u.frozen === true,
+      metricValue: Math.max(0, num(u.metricValue)),
+      reachOuts: Math.max(0, Math.round(num(u.reachOuts))),
+      conversations: Math.max(0, Math.round(num(u.conversations))),
+      commitments: Math.max(0, Math.round(num(u.commitments))),
+      revenue: Math.max(0, num(u.revenue)),
+      did: str(u.did, LONG),
+      learned: str(u.learned, LONG),
+      obstacle: str(u.obstacle, LONG),
+      goals: strings(u.goals, 300, 5),
+      morale: Math.max(1, Math.min(10, Math.round(num(u.morale, 5)))),
+      publishedAt: isoDate(u.publishedAt),
+    });
+  }
+  return [...byWeek.values()].sort((a, b) => b.week.localeCompare(a.week)).slice(0, 520);
+}
+
+/**
+ * A blank weekly update for a week (Monday, YYYY-MM-DD).
+ * @param {string} week
+ * @returns {WeeklyUpdate}
+ */
+export function emptyUpdate(week) {
+  return {
+    id: newId(),
+    week,
+    frozen: false,
+    metricValue: 0,
+    reachOuts: 0,
+    conversations: 0,
+    commitments: 0,
+    revenue: 0,
+    did: "",
+    learned: "",
+    obstacle: "",
+    goals: [],
+    morale: 5,
+    publishedAt: "",
   };
 }

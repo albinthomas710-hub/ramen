@@ -4,12 +4,16 @@ import { DIMENSIONS, readScore, scorecardToMarkdown, weightedScore } from "../do
 import { evaluateJourney } from "../docs/js/journey.js";
 import { founderLog } from "../docs/js/report.js";
 import { parseRoute } from "../docs/js/router.js";
-import { emptyWorkspace } from "../docs/js/workspace.js";
+import { createLead, moveLead } from "../docs/js/pipeline.js";
+import { emptyUpdate, emptyWorkspace } from "../docs/js/workspace.js";
 
 test("parseRoute handles known, unknown and parameterised routes", () => {
   assert.deepEqual(parseRoute(""), { name: "home", param: "" });
   assert.deepEqual(parseRoute("#/"), { name: "home", param: "" });
   assert.deepEqual(parseRoute("#/library"), { name: "library", param: "" });
+  assert.deepEqual(parseRoute("#/log/albin/build-log"), { name: "log", param: "albin/build-log" });
+  assert.deepEqual(parseRoute("#/log/../etc"), { name: "log", param: "" });
+  assert.deepEqual(parseRoute("#/outreach/abc-123"), { name: "outreach", param: "abc-123" });
   assert.deepEqual(parseRoute("#/stage/users"), { name: "stage", param: "users" });
   assert.deepEqual(parseRoute("#/stage/<script>"), { name: "stage", param: "" });
   assert.deepEqual(parseRoute("#/nope"), { name: "home", param: "" });
@@ -33,16 +37,19 @@ test("scorecardToMarkdown lists dimensions and tarpit warnings", () => {
   assert.match(md, /## Tarpit warnings/);
 });
 
-test("founderLog summarises evidence from the workspace", () => {
+test("founderLog summarises pipeline evidence and weekly updates", () => {
   const ws = emptyWorkspace();
-  ws.founder = { name: "Albin", company: "Acme", oneLiner: "Denial alerts for dental clinics." };
-  ws.interviews.push({ id: "1", date: "2026-09-01", person: "Dr. A", role: "", company: "", notes: "", signals: ["pain"], commitment: "money", quotes: ["We lose 6 hours a week"] });
-  ws.weekly.push({ id: "w", week: "2026-09-21", commitments: "Ship v1", done: "Talked to 10 clinics", learned: "" });
-  const stages = [{ id: "users", title: "Talk to users", goal: "", why: "", reading: [], tools: [], deaths: [], gates: [{ id: "i", label: "1 interview", kind: "interviews", min: 1 }] }];
+  ws.founder = { ...ws.founder, name: "Albin", company: "Acme", oneLiner: "Denial alerts for dental clinics." };
+  let lead = createLead({ name: "Dr. A" }, "2026-09-01");
+  lead = moveLead(lead, "paid", "2026-09-10", { amount: 50 });
+  lead.conversations.push({ id: "c", date: "2026-09-05", person: "Dr. A", role: "", company: "", notes: "", signals: ["pain"], commitment: "money", quotes: ["We lose 6 hours a week"] });
+  ws.leads.push(lead);
+  ws.updates.push({ ...emptyUpdate("2026-09-21"), did: "Talked to 10 clinics", reachOuts: 12 });
+  const stages = [{ id: "users", title: "Talk to users", goal: "", why: "", reading: [], tools: [], deaths: [], gates: [{ id: "i", label: "1 conversation", kind: "conversations", min: 1 }] }];
   const md = founderLog(ws, evaluateJourney(stages, ws, { applicationQuestions: 1 }), new Date("2026-09-24T00:00:00Z"));
   assert.match(md, /# Founder log: Acme/);
   assert.match(md, /- \[x\] Talk to users: 1\/1 gates/);
-  assert.match(md, /Commitments: 1 \(time 0, reputation 0, money 1\)/);
+  assert.match(md, /paying customers: 1 · revenue: \$50/);
   assert.match(md, /> We lose 6 hours a week/);
   assert.match(md, /- Did: Talked to 10 clinics/);
 });

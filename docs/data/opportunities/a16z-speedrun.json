@@ -1,0 +1,23 @@
+{
+  "id": "a16z-speedrun",
+  "name": "a16z speedrun",
+  "url": "https://speedrun.a16z.com/",
+  "kind": "accelerator",
+  "summary": "Andreessen Horowitz's 12-week accelerator. Looks for founders who go from zero to one without waiting for permission.",
+  "amount": "$500K for 10% on a SAFE, plus $500K in the next round (per FAQ)",
+  "ageMin": null,
+  "ageMax": null,
+  "countries": [
+    "any"
+  ],
+  "stages": [
+    "idea",
+    "building",
+    "launched",
+    "revenue"
+  ],
+  "cadence": "Cohorts; see the site for dates",
+  "eligibility": "Open worldwide. Solo founders can apply, but teams are preferred. Early validation is encouraged but not required.",
+  "sourceUrl": "https://speedrun.a16z.com/faq",
+  "verifiedAt": "2026-09-24"
+}

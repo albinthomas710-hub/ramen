@@ -1,11 +1,11 @@
 /**
- * Rebuild docs/data/resources.index.json and docs/data/accelerators.index.json
+ * Rebuild docs/data/resources.index.json and docs/data/opportunities.index.json
  * from the per-item JSON files. Refuses to write when any resource is invalid.
  */
 
 import { writeFileSync } from "node:fs";
 import { validateResource } from "../docs/js/library.js";
-import { ACCELERATORS_INDEX_FILE, INDEX_FILE, readAcceleratorFiles, readResourceFiles, renderAcceleratorIndex, renderIndex } from "./lib.mjs";
+import { INDEX_FILE, OPPORTUNITIES_INDEX_FILE, readOpportunityFiles, readResourceFiles, renderIndex, renderOpportunityIndex } from "./lib.mjs";
 
 /** @type {import("../docs/js/library.js").PublicResource[]} */
 const valid = [];
@@ -21,6 +21,6 @@ for (const { file, data, error } of readResourceFiles()) {
 }
 if (failed) process.exit(1);
 writeFileSync(INDEX_FILE, renderIndex(valid));
-const accelerators = readAcceleratorFiles().map(({ data }) => /** @type {{name: string}} */ (data));
-writeFileSync(ACCELERATORS_INDEX_FILE, renderAcceleratorIndex(accelerators));
-console.log(`Wrote ${valid.length} resources and ${accelerators.length} accelerators to the index files`);
+const opportunities = readOpportunityFiles().map(({ data }) => /** @type {{name: string}} */ (data));
+writeFileSync(OPPORTUNITIES_INDEX_FILE, renderOpportunityIndex(opportunities));
+console.log(`Wrote ${valid.length} resources and ${opportunities.length} opportunities to the index files`);

@@ -7,16 +7,20 @@ import { APP_NAME } from "./config.js";
 import { el, replace } from "./render.js";
 import { parseRoute } from "./router.js";
 import { browserStorage, createStore } from "./store.js";
-import { renderAccelerators } from "./views/accelerators.js";
 import { renderApply } from "./views/apply.js";
 import { renderData } from "./views/data.js";
 import { renderGrowth } from "./views/growth.js";
 import { renderIdeas } from "./views/ideas.js";
-import { renderInterviews } from "./views/interviews.js";
 import { renderDashboard, renderStage } from "./views/journey.js";
 import { renderKit } from "./views/kit.js";
 import { renderLibrary } from "./views/library.js";
-import { renderOfficeHours } from "./views/officehours.js";
+import { renderLog } from "./views/log.js";
+import { renderOpportunities } from "./views/opportunities.js";
+import { renderOutreach } from "./views/outreach.js";
+import { renderPartner } from "./views/partner.js";
+import { renderLead, renderPipeline } from "./views/pipeline.js";
+import { renderRadar } from "./views/radar.js";
+import { renderToday } from "./views/today.js";
 import { renderWeekly } from "./views/weekly.js";
 
 /**
@@ -24,20 +28,25 @@ import { renderWeekly } from "./views/weekly.js";
  * @typedef {import("./views/ui.js").AppData} AppData
  */
 
-/** @type {Record<string, {title: string, render: (app: App, param: string) => HTMLElement}>} */
+/** @type {Record<string, {title: string, nav: string, render: (app: App, param: string) => HTMLElement}>} */
 const VIEWS = {
-  home: { title: "Journey", render: (app) => renderDashboard(app) },
-  stage: { title: "Stage", render: (app, param) => renderStage(app, param) },
-  library: { title: "Library", render: (app) => renderLibrary(app) },
-  ideas: { title: "Idea lab", render: () => renderIdeas() },
-  "office-hours": { title: "Office hours", render: (app) => renderOfficeHours(app) },
-  interviews: { title: "Talk to users", render: (app) => renderInterviews(app) },
-  growth: { title: "Growth", render: (app) => renderGrowth(app) },
-  weekly: { title: "Weekly check-in", render: (app) => renderWeekly(app) },
-  apply: { title: "Application studio", render: (app) => renderApply(app) },
-  accelerators: { title: "Accelerators", render: (app) => renderAccelerators(app) },
-  kit: { title: "Agent kit", render: (app) => renderKit(app) },
-  data: { title: "My data", render: (app) => renderData(app) },
+  home: { title: "Today", nav: "home", render: (app) => renderToday(app) },
+  radar: { title: "Pain radar", nav: "radar", render: (app) => renderRadar(app) },
+  pipeline: { title: "Pipeline", nav: "pipeline", render: (app) => renderPipeline(app) },
+  lead: { title: "Person", nav: "pipeline", render: (app, param) => renderLead(app, param) },
+  outreach: { title: "Outreach", nav: "outreach", render: (app, param) => renderOutreach(app, param) },
+  weekly: { title: "Weekly update", nav: "weekly", render: (app) => renderWeekly(app) },
+  partner: { title: "AI partner", nav: "partner", render: (app) => renderPartner(app) },
+  journey: { title: "Journey", nav: "journey", render: (app) => renderDashboard(app) },
+  stage: { title: "Stage", nav: "journey", render: (app, param) => renderStage(app, param) },
+  library: { title: "Library", nav: "library", render: (app) => renderLibrary(app) },
+  ideas: { title: "Idea lab", nav: "radar", render: () => renderIdeas() },
+  growth: { title: "Growth", nav: "growth", render: (app) => renderGrowth(app) },
+  opportunities: { title: "Opportunities", nav: "opportunities", render: (app) => renderOpportunities(app) },
+  apply: { title: "Application studio", nav: "apply", render: (app) => renderApply(app) },
+  kit: { title: "Agent kit", nav: "kit", render: (app) => renderKit(app) },
+  data: { title: "My data", nav: "data", render: (app) => renderData(app) },
+  log: { title: "Build log", nav: "", render: (_app, param) => renderLog(param) },
 };
 
 /**
@@ -55,25 +64,25 @@ async function fetchData(name) {
  * @returns {Promise<AppData>}
  */
 async function loadData() {
-  const [journey, resources, questions, accelerators] = await Promise.all([
+  const [journey, resources, questions, opportunities, interview] = await Promise.all([
     fetchData("journey.json"),
     fetchData("resources.index.json"),
     fetchData("yc-questions.json"),
-    fetchData("accelerators.index.json"),
+    fetchData("opportunities.index.json"),
+    fetchData("yc-interview.json"),
   ]);
-  return /** @type {AppData} */ ({ journey, resources, questions, accelerators });
+  return /** @type {AppData} */ ({ journey, resources, questions, opportunities, interview });
 }
 
 /**
  * Mark the active nav link.
- * @param {string} routeName
+ * @param {string} navName
  * @returns {void}
  */
-function markNav(routeName) {
+function markNav(navName) {
   for (const anchor of document.querySelectorAll('nav.site-nav a[href^="#"]')) {
     const target = parseRoute(anchor.getAttribute("href") ?? "").name;
-    const active = target === routeName || (routeName === "stage" && target === "home");
-    if (active) anchor.setAttribute("aria-current", "page");
+    if (target === navName) anchor.setAttribute("aria-current", "page");
     else anchor.removeAttribute("aria-current");
   }
 }
@@ -107,7 +116,7 @@ async function boot() {
     const scroll = globalThis.scrollY;
     replace(main, view.render(app, route.param));
     document.title = `${view.title} · ${APP_NAME}`;
-    markNav(route.name);
+    markNav(view.nav);
     if (keepScroll) {
       globalThis.scrollTo(0, scroll);
       return;

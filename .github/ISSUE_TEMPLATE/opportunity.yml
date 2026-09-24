@@ -1,7 +1,7 @@
-name: Suggest or correct an accelerator
-description: Add a programme to the accelerator directory, or fix outdated details.
-title: "[Accelerator] "
-labels: ["accelerator"]
+name: Suggest or correct an opportunity
+description: Add an accelerator, fellowship, grant or program to the opportunity radar, or fix outdated details (age, country, deal).
+title: "[Opportunity] "
+labels: ["opportunity"]
 body:
   - type: input
     id: name

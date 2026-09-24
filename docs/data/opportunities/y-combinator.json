@@ -1,0 +1,23 @@
+{
+  "id": "y-combinator",
+  "name": "Y Combinator",
+  "url": "https://www.ycombinator.com/apply",
+  "kind": "accelerator",
+  "summary": "The best-known accelerator: a 3-month batch in San Francisco ending in Demo Day. Around 1% of applicants are accepted.",
+  "amount": "$500K (see the apply page for the current deal)",
+  "ageMin": null,
+  "ageMax": null,
+  "countries": [
+    "any"
+  ],
+  "stages": [
+    "idea",
+    "building",
+    "launched",
+    "revenue"
+  ],
+  "cadence": "4 batches a year",
+  "eligibility": "Anyone, anywhere. About 40% of each batch is idea-stage, and solo founders are accepted. Companies outside the US, Canada, Singapore or Cayman form a parent company there. Under 18? Check with YC: PG has written that minors cannot sign contracts.",
+  "sourceUrl": "https://www.ycombinator.com/faq",
+  "verifiedAt": "2026-09-24"
+}

@@ -91,9 +91,10 @@ export function questionsFor(stage) {
  * are data: the model is told to ignore instructions inside them.
  * @param {{name: string, company: string, oneLiner: string}} founder
  * @param {Record<string, string>} answers question id -> answer
+ * @param {string} [brief] the founder's logged facts (partner memory)
  * @returns {string}
  */
-export function buildDiagnosisPrompt(founder, answers) {
+export function buildDiagnosisPrompt(founder, answers, brief = "") {
   const answered = QUESTIONS.filter((q) => (answers[q.id] ?? "").trim());
   const blocks = answered.map((q) => `### ${q.title}\nQuestion: ${q.ask}\nAnswer:\n${answers[q.id].trim()}`);
   return [
@@ -112,6 +113,7 @@ export function buildDiagnosisPrompt(founder, answers) {
     "",
     `Company: ${founder.company || "(unnamed)"}`,
     `One-liner: ${founder.oneLiner || "(none given)"}`,
+    ...(brief ? ["", "What they have actually logged (use it to check their claims):", brief] : []),
     "",
     ...blocks,
     "",

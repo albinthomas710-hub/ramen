@@ -1,0 +1,20 @@
+{
+  "id": "entrepreneur-first",
+  "name": "Entrepreneur First",
+  "url": "https://www.joinef.com/",
+  "kind": "accelerator",
+  "summary": "A talent investor that helps exceptional individuals find a co-founder and start a company.",
+  "amount": "See the official site",
+  "ageMin": null,
+  "ageMax": null,
+  "countries": [
+    "any"
+  ],
+  "stages": [
+    "idea"
+  ],
+  "cadence": "Cohorts",
+  "eligibility": "Ambitious individuals before they have a team or idea.",
+  "sourceUrl": "https://www.joinef.com/",
+  "verifiedAt": "2026-09-24"
+}

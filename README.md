@@ -1,6 +1,8 @@
 # Ramen
 
-**The open-source founder operating system. An evidence-based path from idea to accelerator, in your browser, for free.**
+**AI made building free. Ramen gets you users: every week, in public.**
+
+An open-source, zero-server "Season OS" for early founders. Find people in pain, reach them, hold real conversations, win commitments and payments, and post your numbers every Monday. The same evidence then fills your YC application and your mock interview.
 
 Named after Paul Graham's "ramen profitable": the point where a startup makes just enough to keep going, so the founders get to decide what happens next.
 
@@ -8,69 +10,67 @@ Named after Paul Graham's "ramen profitable": the point where a startup makes ju
 
 ## Why
 
-Starting a company has never been cheaper. AI agents can build an MVP in days. What still kills most startups is not code. Founders build something nobody wants, never talk to users, can't tell whether they are growing, and give up.
+Coding agents can ship an MVP in a weekend. What still kills most startups is people: founders build something nobody wants, never talk to users, launch to silence, and give up alone.
 
-The advice that fixes this is public: PG's essays, YC's library, *The Mom Test*. But it is scattered, and nothing holds you to it. Ramen turns that advice into a path with **exit gates you can only pass with evidence**:
+- "Built it but no users" matches over 1,000 Hacker News stories since 2025.
+- The two biggest founder pains on HN are **getting users** and **loneliness**.
+- The programs young founders loved (Buildspace's Nights & Weekends, Pioneer, YC Startup School) all ran on the same engine: **a weekly update with a deadline and an audience**. Most of them are gone.
 
-- You can't finish "Talk to users" by ticking a box. You finish it by logging 10 interviews that produced 3 real commitments (time, reputation or money).
-- You pass "Grow" when your own weekly numbers show 5%+ growth over four weeks.
-- When you apply to YC, the answers draw on those same logs, so every claim has a record behind it.
+Ramen is that engine, open source, so it can't die. Plus the tools to do the actual work of getting users.
 
-## What's inside
+## The loop
+
+```
+Pain radar ──> Pipeline ──> Weekly update (Monday) ──> Build log + season thread + card
+ HN, GitHub,    found → contacted → replied →          auto-filled from the pipeline
+ Stack Exchange talked → committed → PAID              streak with 2 freezes a season
+ (170+ sites)   Outreach studio writes each message
+                ▲                                        │
+                └──── AI partner with memory ◀───────────┘
+                      weekly review · office hours · 10-minute mock YC interview
+```
 
 | | |
 |---|---|
-| **Journey** | Seven stages (Founder → Problem → Users → Build → Launch → Grow → Apply). Each has a goal, exit gates computed from your data, essential reading, and the ways founders usually die at that stage. |
-| **Resource library** | 56 curated resources (PG, YC, a16z, Sequoia, First Round, tools with free tiers). Add your own privately, then propose any of them to the public library with one click. |
-| **Idea lab** | A tarpit check and a nine-dimension scorecard. Links to [Hairfire](https://github.com/albinthomas710-hub/hairfire) to mine real complaints for evidence. |
-| **Office hours** | The six forcing questions (adapted from [gstack](https://github.com/garrytan/gstack)'s `/office-hours`) with a blunt AI diagnosis and one assignment for the week. |
-| **Talk to users** | A Mom Test script generator, a linter that flags "would you use this?" questions, and an interview log that counts commitments and captures pain quotes. |
-| **Growth** | A weekly metric with week-over-week growth measured against the YC bar, projections, PG's *default alive or default dead* calculator, and an investor-update generator. |
-| **Weekly check-in** | Committed, did, learned: the rhythm YC runs on. |
-| **Application studio** | YC's public questions with limits and counters, facts pulled from your logs, a harsh AI critique that won't invent numbers, and a one-minute video script. |
-| **Accelerators** | YC, a16z speedrun, Sequoia Arc, Techstars, 500 Global, South Park Commons, Neo, HF0, Antler, Entrepreneur First. |
-| **Agent kit** | A CLAUDE.md / AGENTS.md for building your MVP with Claude Code, Antigravity or Cursor, plus the gstack install and weekly loop. |
-| **Founder log** | One click exports a proof-of-work document built from everything you logged. |
+| **Today** | What to do right now: follow-ups due, 5 reach-outs a day, this week vs last week, your streak, and your next journey gate. |
+| **Pain radar** | Searches Hacker News, GitHub issues and 20 Stack Exchange communities (personal finance, freelancing, video, gaming, cooking, home improvement…) for people complaining. Scores pain language and saves the person behind each post as a lead. No key needed. |
+| **Pipeline** | Every person from found to paid. Every move is dated, so weekly numbers are facts. Conversations are logged Mom Test style, with verbatim quotes. |
+| **Outreach studio** | The right message for each stage: public reply, first DM, cold email, follow-up, call ask, intro ask, pre-sale. A linter flags pitches, hype words, missing asks and "would you use this?" questions. Optional AI personalisation. You send everything yourself. |
+| **Weekly update** | A 2-minute Monday ritual. It publishes to *your own* GitHub build log, posts to the season thread, and renders a shareable card. Streaks come with 2 freezes per 6-week season, because research on streaks says rigid ones make people quit. |
+| **AI partner** | Reads a compact brief of everything you logged. It runs a weekly review ("you committed to 20 reach-outs; you did 6"), office hours (the six forcing questions from gstack's `/office-hours`), and a **timed 10-minute mock YC interview** built from YC's published interview questions, then gives a verdict. |
+| **Journey** | Seven stages whose gates pass only on evidence: 20 people saved, 30 reached, 10 conversations, 3 commitments, a first payment, a 4-week streak, 2 mock interviews. |
+| **Opportunities** | YC, a16z speedrun, Sequoia Arc, SPC, Z Fellows, Thiel, Emergent Ventures India, Hack Club, Startup School and more, matched to your **age, country and stage**, with sources and check dates. |
+| **Also** | A 56-resource library with community contributions, an application studio fed by your real numbers, growth and default-alive math, an agent kit (gstack plus CLAUDE.md), and a founder log export. |
 
-## Privacy and cost
+## Free forever, private by default
 
-- **No server, no account, no tracking.** Everything lives in your browser's storage. Export a JSON backup any time; import it on another device.
-- **AI is optional.** Bring a free Gemini key (it goes only to Google, straight from your browser), or press *Copy prompt* and use any chat AI.
-- **Free to run forever.** Static files on GitHub Pages. The community library is plain JSON files in this repo, moderated through pull requests.
+- **No server, no account.** Your workspace lives in your browser. Export or import a JSON backup any time.
+- **Public by choice:** your weekly updates go to a GitHub repo *you* own. Anyone can read them at `ramen/#/log/<you>/<repo>`, served by GitHub's public API.
+- **AI optional:** use your own free Gemini key (sent only to Google), or copy any prompt into any chat AI.
+- **Network access** is limited by CSP to: Gemini, HN Algolia, Stack Exchange, the GitHub API and raw.githubusercontent.com. Nothing else.
 
-## How the community library works
-
-1. In the app, add a resource to your personal library and press **Make public**. That opens a prefilled GitHub issue (you can also [open one directly](../../issues/new?template=resource.yml)).
-2. A maintainer reviews it and adds the `approved` label.
-3. A GitHub Action validates it, writes `docs/data/resources/<slug>.json`, and opens a pull request. If something is wrong, it comments on the issue with what to fix.
-
-Every resource has a public history, spam never reaches the site, and nothing needs a database.
-
-## Run it locally
+## Run it
 
 ```bash
-git clone https://github.com/albinthomas710-hub/ramen && cd ramen
-python -m http.server 8810 --directory docs   # or any static server
+python -m http.server 8820 --directory docs
 ```
 
-Open http://localhost:8810. There is no build step.
-
-For development (Node 22+):
+Development (Node 22+):
 
 ```bash
 npm install
-npm run check    # lint + typecheck (tsc on JSDoc) + tests + data validation + security guard
-npm run index    # rebuild the index files after editing docs/data
-npm run links    # check every resource link still works
+npm run check   # eslint + tsc --checkJs --strict + node:test + data validation + security guard
+npm run index   # after editing docs/data/resources or docs/data/opportunities
+npm run links   # check every link still resolves
 ```
 
 ## Contributing
 
-Resources, accelerators, better journey gates, translations and bug fixes are all welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Resources, opportunities (with a source link), outreach templates, radar sources and translations are all welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and [TODOS.md](TODOS.md).
 
 ## Credits
 
-Built on the shoulders of Paul Graham's essays, Y Combinator's Startup Library, Rob Fitzpatrick's *The Mom Test*, and Garry Tan's [gstack](https://github.com/garrytan/gstack). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Ramen is not affiliated with Y Combinator or any accelerator.
+Paul Graham's essays, Y Combinator's Startup Library and interview guide, Rob Fitzpatrick's *The Mom Test*, and Garry Tan's [gstack](https://github.com/garrytan/gstack). Pain scoring is adapted from [Hairfire](https://github.com/albinthomas710-hub/hairfire). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Not affiliated with Y Combinator or any program listed.
 
 ## License
 

@@ -1,10 +1,10 @@
 /**
- * Check that every resource and accelerator link still resolves.
+ * Check that every resource and opportunity link still resolves.
  * Run locally or on a schedule (`npm run links`). Sites that block bots
  * (403/429) are reported as warnings, not failures.
  */
 
-import { readAcceleratorFiles, readResourceFiles } from "./lib.mjs";
+import { readOpportunityFiles, readResourceFiles } from "./lib.mjs";
 
 const TIMEOUT_MS = 20_000;
 const HEADERS = { "User-Agent": "Mozilla/5.0 (compatible; RamenLinkCheck/1.0; +https://github.com/albinthomas710-hub/ramen)" };
@@ -14,8 +14,10 @@ const targets = readResourceFiles().map(({ file, data }) => ({
   name: `resources/${file}`,
   url: String(/** @type {{url?: unknown}} */ (data ?? {}).url ?? ""),
 }));
-for (const { file, data } of readAcceleratorFiles()) {
-  targets.push({ name: `accelerators/${file}`, url: String(/** @type {{url?: unknown}} */ (data ?? {}).url ?? "") });
+for (const { file, data } of readOpportunityFiles()) {
+  const record = /** @type {{url?: unknown, sourceUrl?: unknown}} */ (data ?? {});
+  targets.push({ name: `opportunities/${file}`, url: String(record.url ?? "") });
+  if (record.sourceUrl !== record.url) targets.push({ name: `opportunities/${file} (source)`, url: String(record.sourceUrl ?? "") });
 }
 
 /**

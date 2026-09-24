@@ -1,15 +1,16 @@
 /**
  * CI data check: every resource is valid, file names match slugs, links are
  * not duplicated, the index is up to date, and the journey, application
- * questions and accelerator files are well formed.
+ * questions, mock-interview questions and opportunity files are well formed.
  */
 
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { validateJourney } from "../docs/js/journey.js";
-import { isHttpsUrl, normalizeUrl, validateResource } from "../docs/js/library.js";
+import { normalizeUrl, validateResource } from "../docs/js/library.js";
+import { validateOpportunity } from "../docs/js/opportunities.js";
 import { validateQuestions } from "../docs/js/ycapp.js";
-import { ACCELERATORS_INDEX_FILE, DATA_DIR, INDEX_FILE, readAcceleratorFiles, readResourceFiles, renderAcceleratorIndex, renderIndex } from "./lib.mjs";
+import { DATA_DIR, INDEX_FILE, OPPORTUNITIES_INDEX_FILE, readOpportunityFiles, readResourceFiles, renderIndex, renderOpportunityIndex } from "./lib.mjs";
 
 /** @type {string[]} */
 const errors = [];
@@ -58,28 +59,30 @@ const slugs = new Set(valid.map((r) => r.slug));
 for (const problem of validateJourney(readJson("journey.json"), slugs)) errors.push(`journey.json: ${problem}`);
 for (const problem of validateQuestions(readJson("yc-questions.json"))) errors.push(`yc-questions.json: ${problem}`);
 
+const interview = readJson("yc-interview.json");
+if (!Array.isArray(interview) || interview.length < 5) errors.push("yc-interview.json: needs at least 5 questions");
+for (const q of Array.isArray(interview) ? interview : []) {
+  if (!q || typeof q.id !== "string" || typeof q.text !== "string" || typeof q.why !== "string") errors.push("yc-interview.json: every question needs id, text and why");
+}
+
 /** @type {Array<{name: string}>} */
-const accelerators = [];
-for (const { file, data, error } of readAcceleratorFiles()) {
+const opportunities = [];
+for (const { file, data, error } of readOpportunityFiles()) {
   if (error) {
-    errors.push(`accelerators/${file}: invalid JSON (${error})`);
+    errors.push(`opportunities/${file}: invalid JSON (${error})`);
     continue;
   }
+  for (const problem of validateOpportunity(data, file)) errors.push(`opportunities/${problem}`);
   const record = data && typeof data === "object" ? /** @type {Record<string, unknown>} */ (data) : {};
-  for (const key of ["id", "name", "url", "focus", "format", "deal"]) {
-    if (typeof record[key] !== "string" || !String(record[key]).trim()) errors.push(`accelerators/${file}: missing ${key}`);
-  }
-  if (typeof record.url === "string" && !isHttpsUrl(record.url)) errors.push(`accelerators/${file}: url must be https`);
-  if (record.id !== file.replace(/\.json$/, "")) errors.push(`accelerators/${file}: id must match the file name`);
-  accelerators.push({ ...record, name: String(record.name ?? "") });
+  opportunities.push({ ...record, name: String(record.name ?? "") });
 }
-const actualAccelerators = existsSync(ACCELERATORS_INDEX_FILE) ? readFileSync(ACCELERATORS_INDEX_FILE, "utf8").replace(/\r\n/g, "\n") : "";
-if (actualAccelerators !== renderAcceleratorIndex(accelerators)) {
-  errors.push("accelerators.index.json is out of date: run `npm run index`");
+const actualOpportunities = existsSync(OPPORTUNITIES_INDEX_FILE) ? readFileSync(OPPORTUNITIES_INDEX_FILE, "utf8").replace(/\r\n/g, "\n") : "";
+if (actualOpportunities !== renderOpportunityIndex(opportunities)) {
+  errors.push("opportunities.index.json is out of date: run `npm run index`");
 }
 
 if (errors.length > 0) {
   for (const e of errors) console.error(`✗ ${e}`);
   process.exit(1);
 }
-console.log(`✓ ${valid.length} resources, journey, questions and accelerators are valid`);
+console.log(`✓ ${valid.length} resources, journey, questions and opportunities are valid`);

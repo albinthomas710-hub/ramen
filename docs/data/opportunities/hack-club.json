@@ -1,0 +1,22 @@
+{
+  "id": "hack-club",
+  "name": "Hack Club",
+  "url": "https://hackclub.com/",
+  "kind": "community",
+  "summary": "A global community of teenage builders. Its 'You Ship, We Ship' programs reward shipped projects.",
+  "amount": "Free; prizes and grants for shipped projects",
+  "ageMin": null,
+  "ageMax": 18,
+  "countries": [
+    "any"
+  ],
+  "stages": [
+    "idea",
+    "building",
+    "launched"
+  ],
+  "cadence": "Always open",
+  "eligibility": "Teenagers (high school age).",
+  "sourceUrl": "https://ysws.hackclub.com/",
+  "verifiedAt": "2026-09-24"
+}

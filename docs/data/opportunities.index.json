@@ -1,0 +1,355 @@
+[
+  {
+    "id": "1517-fund",
+    "name": "1517 Fund",
+    "url": "https://www.1517fund.com/",
+    "kind": "grant",
+    "summary": "A venture fund and grant program that backs dropouts and students building things.",
+    "amount": "See the official site",
+    "ageMin": null,
+    "ageMax": null,
+    "countries": [
+      "any"
+    ],
+    "stages": [
+      "idea",
+      "building",
+      "launched",
+      "revenue"
+    ],
+    "cadence": "Rolling",
+    "eligibility": "Students and dropouts; check the site for current programs.",
+    "sourceUrl": "https://www.1517fund.com/",
+    "verifiedAt": "2026-09-24"
+  },
+  {
+    "id": "a16z-speedrun",
+    "name": "a16z speedrun",
+    "url": "https://speedrun.a16z.com/",
+    "kind": "accelerator",
+    "summary": "Andreessen Horowitz's 12-week accelerator. Looks for founders who go from zero to one without waiting for permission.",
+    "amount": "$500K for 10% on a SAFE, plus $500K in the next round (per FAQ)",
+    "ageMin": null,
+    "ageMax": null,
+    "countries": [
+      "any"
+    ],
+    "stages": [
+      "idea",
+      "building",
+      "launched",
+      "revenue"
+    ],
+    "cadence": "Cohorts; see the site for dates",
+    "eligibility": "Open worldwide. Solo founders can apply, but teams are preferred. Early validation is encouraged but not required.",
+    "sourceUrl": "https://speedrun.a16z.com/faq",
+    "verifiedAt": "2026-09-24"
+  },
+  {
+    "id": "antler",
+    "name": "Antler",
+    "url": "https://www.antler.co/",
+    "kind": "accelerator",
+    "summary": "A residency where you meet co-founders, validate ideas and pitch for investment, in many countries including India.",
+    "amount": "See your location's terms",
+    "ageMin": null,
+    "ageMax": null,
+    "countries": [
+      "any"
+    ],
+    "stages": [
+      "idea"
+    ],
+    "cadence": "Cohorts by city",
+    "eligibility": "Individuals before they have a co-founder or idea.",
+    "sourceUrl": "https://www.antler.co/",
+    "verifiedAt": "2026-09-24"
+  },
+  {
+    "id": "emergent-ventures-india",
+    "name": "Emergent Ventures India",
+    "url": "https://www.mercatus.org/emergent-ventures",
+    "kind": "grant",
+    "summary": "Tyler Cowen's fast grants for ambitious people. The India program funds very young builders (the 19th cohort, Sept 2026, included 16- and 18-year-olds).",
+    "amount": "Grants; amounts vary",
+    "ageMin": null,
+    "ageMax": null,
+    "countries": [
+      "IN"
+    ],
+    "stages": [
+      "idea",
+      "building",
+      "launched",
+      "revenue"
+    ],
+    "cadence": "Rolling",
+    "eligibility": "Ambitious individuals with projects; India-focused cohorts. There is no fixed age rule in the announcements.",
+    "sourceUrl": "https://marginalrevolution.com/marginalrevolution/2026/09/emergent-ventures-india-19th-cohort.html",
+    "verifiedAt": "2026-09-24"
+  },
+  {
+    "id": "entrepreneur-first",
+    "name": "Entrepreneur First",
+    "url": "https://www.joinef.com/",
+    "kind": "accelerator",
+    "summary": "A talent investor that helps exceptional individuals find a co-founder and start a company.",
+    "amount": "See the official site",
+    "ageMin": null,
+    "ageMax": null,
+    "countries": [
+      "any"
+    ],
+    "stages": [
+      "idea"
+    ],
+    "cadence": "Cohorts",
+    "eligibility": "Ambitious individuals before they have a team or idea.",
+    "sourceUrl": "https://www.joinef.com/",
+    "verifiedAt": "2026-09-24"
+  },
+  {
+    "id": "hack-club",
+    "name": "Hack Club",
+    "url": "https://hackclub.com/",
+    "kind": "community",
+    "summary": "A global community of teenage builders. Its 'You Ship, We Ship' programs reward shipped projects.",
+    "amount": "Free; prizes and grants for shipped projects",
+    "ageMin": null,
+    "ageMax": 18,
+    "countries": [
+      "any"
+    ],
+    "stages": [
+      "idea",
+      "building",
+      "launched"
+    ],
+    "cadence": "Always open",
+    "eligibility": "Teenagers (high school age).",
+    "sourceUrl": "https://ysws.hackclub.com/",
+    "verifiedAt": "2026-09-24"
+  },
+  {
+    "id": "hf0",
+    "name": "HF0",
+    "url": "https://www.hf0.com/",
+    "kind": "accelerator",
+    "summary": "A residency in San Francisco where founders live and build together. Very selective.",
+    "amount": "See the official site",
+    "ageMin": null,
+    "ageMax": null,
+    "countries": [
+      "any"
+    ],
+    "stages": [
+      "building",
+      "launched",
+      "revenue"
+    ],
+    "cadence": "Cohorts",
+    "eligibility": "Exceptional and repeat founders with a record of shipping.",
+    "sourceUrl": "https://www.hf0.com/",
+    "verifiedAt": "2026-09-24"
+  },
+  {
+    "id": "neo-scholars",
+    "name": "Neo Scholars",
+    "url": "https://neo.com/scholars",
+    "kind": "fellowship",
+    "summary": "A community and mentorship program for exceptional technical university students.",
+    "amount": "Mentorship and community (see site)",
+    "ageMin": null,
+    "ageMax": null,
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "stages": [
+      "idea",
+      "building",
+      "launched"
+    ],
+    "cadence": "Yearly",
+    "eligibility": "Undergraduates, mainly in the US and Canada. The technical assessment and references matter most.",
+    "sourceUrl": "https://neo.com/scholars",
+    "verifiedAt": "2026-09-24"
+  },
+  {
+    "id": "sequoia-arc",
+    "name": "Sequoia Arc",
+    "url": "https://www.sequoiacap.com/arc/",
+    "kind": "accelerator",
+    "summary": "Sequoia's program for outlier founders at pre-seed and seed.",
+    "amount": "See the official site",
+    "ageMin": null,
+    "ageMax": null,
+    "countries": [
+      "any"
+    ],
+    "stages": [
+      "idea",
+      "building",
+      "launched"
+    ],
+    "cadence": "Twice-a-year open call",
+    "eligibility": "Pre-seed and seed founders. Sequoia publishes few criteria, so read the call carefully.",
+    "sourceUrl": "https://www.sequoiacap.com/arc/",
+    "verifiedAt": "2026-09-24"
+  },
+  {
+    "id": "south-park-commons",
+    "name": "South Park Commons",
+    "url": "https://www.southparkcommons.com/",
+    "kind": "fellowship",
+    "summary": "A community for builders in the '-1 to 0' phase, before they have picked an idea, with a Founder Fellowship for those ready to start.",
+    "amount": "Residency: no cost, no equity. Fellowship funding: see site",
+    "ageMin": null,
+    "ageMax": null,
+    "countries": [
+      "any"
+    ],
+    "stages": [
+      "idea",
+      "building"
+    ],
+    "cadence": "See the site",
+    "eligibility": "Pre-idea to pre-launch builders. The program is in person; check locations.",
+    "sourceUrl": "https://www.southparkcommons.com/",
+    "verifiedAt": "2026-09-24"
+  },
+  {
+    "id": "techstars",
+    "name": "Techstars",
+    "url": "https://www.techstars.com/accelerators",
+    "kind": "accelerator",
+    "summary": "Mentorship-driven 3-month accelerators in many cities and sectors.",
+    "amount": "Varies by program",
+    "ageMin": null,
+    "ageMax": null,
+    "countries": [
+      "any"
+    ],
+    "stages": [
+      "building",
+      "launched",
+      "revenue"
+    ],
+    "cadence": "By program",
+    "eligibility": "Varies by program; pick the one whose sector and mentors fit.",
+    "sourceUrl": "https://www.techstars.com/accelerators",
+    "verifiedAt": "2026-09-24"
+  },
+  {
+    "id": "thiel-fellowship",
+    "name": "Thiel Fellowship",
+    "url": "https://thielfellowship.org/",
+    "kind": "fellowship",
+    "summary": "$250K over two years, with no equity taken, for young people who build instead of going to college.",
+    "amount": "$250K over 2 years, no equity",
+    "ageMin": null,
+    "ageMax": 22,
+    "countries": [
+      "any"
+    ],
+    "stages": [
+      "idea",
+      "building",
+      "launched",
+      "revenue"
+    ],
+    "cadence": "Rolling",
+    "eligibility": "Age 22 or under, no degree, and you must drop out of school to accept. You can apply alone.",
+    "sourceUrl": "https://thielfellowship.org/faq",
+    "verifiedAt": "2026-09-24"
+  },
+  {
+    "id": "y-combinator",
+    "name": "Y Combinator",
+    "url": "https://www.ycombinator.com/apply",
+    "kind": "accelerator",
+    "summary": "The best-known accelerator: a 3-month batch in San Francisco ending in Demo Day. Around 1% of applicants are accepted.",
+    "amount": "$500K (see the apply page for the current deal)",
+    "ageMin": null,
+    "ageMax": null,
+    "countries": [
+      "any"
+    ],
+    "stages": [
+      "idea",
+      "building",
+      "launched",
+      "revenue"
+    ],
+    "cadence": "4 batches a year",
+    "eligibility": "Anyone, anywhere. About 40% of each batch is idea-stage, and solo founders are accepted. Companies outside the US, Canada, Singapore or Cayman form a parent company there. Under 18? Check with YC: PG has written that minors cannot sign contracts.",
+    "sourceUrl": "https://www.ycombinator.com/faq",
+    "verifiedAt": "2026-09-24"
+  },
+  {
+    "id": "yc-cofounder-matching",
+    "name": "YC Co-Founder Matching",
+    "url": "https://www.ycombinator.com/cofounder-matching",
+    "kind": "community",
+    "summary": "Find a co-founder, especially a technical one. YC says a technical founder on the team is the biggest factor for getting an interview.",
+    "amount": "Free",
+    "ageMin": null,
+    "ageMax": null,
+    "countries": [
+      "any"
+    ],
+    "stages": [
+      "idea",
+      "building"
+    ],
+    "cadence": "Always open",
+    "eligibility": "Open to founders worldwide.",
+    "sourceUrl": "https://www.ycombinator.com/cofounder-matching",
+    "verifiedAt": "2026-09-24"
+  },
+  {
+    "id": "yc-startup-school",
+    "name": "YC Startup School",
+    "url": "https://www.startupschool.org/",
+    "kind": "course",
+    "summary": "YC's free online program with weekly progress updates and a founder community. 45% of a recent YC batch had done it.",
+    "amount": "Free",
+    "ageMin": null,
+    "ageMax": null,
+    "countries": [
+      "any"
+    ],
+    "stages": [
+      "idea",
+      "building",
+      "launched",
+      "revenue"
+    ],
+    "cadence": "Always open",
+    "eligibility": "Open to anyone.",
+    "sourceUrl": "https://www.startupschool.org/faq",
+    "verifiedAt": "2026-09-24"
+  },
+  {
+    "id": "z-fellows",
+    "name": "Z Fellows",
+    "url": "https://www.zfellows.com/",
+    "kind": "fellowship",
+    "summary": "A one-week program for technical builders of any age, with an optional small investment.",
+    "amount": "Optional $10K (see site for terms)",
+    "ageMin": null,
+    "ageMax": null,
+    "countries": [
+      "any"
+    ],
+    "stages": [
+      "idea",
+      "building",
+      "launched"
+    ],
+    "cadence": "Rolling cohorts",
+    "eligibility": "Technical builders of all ages; solo founders are fine.",
+    "sourceUrl": "https://www.zfellows.com/",
+    "verifiedAt": "2026-09-24"
+  }
+]

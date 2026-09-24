@@ -97,7 +97,7 @@ test("store saves, loads, handles keys and clears only its own data", () => {
 test("store survives corrupt JSON and missing storage", () => {
   const local = new MemoryStorage();
   local.setItem("ramen:workspace", "{not json");
-  assert.equal(createStore(null, local).loadWorkspace().version, 1);
+  assert.equal(createStore(null, local).loadWorkspace().version, 2);
   const none = createStore(null, null);
   assert.equal(none.saveWorkspace(emptyWorkspace()), false);
   assert.equal(none.getKey(), "");
@@ -124,7 +124,7 @@ const stages = [
     tools: [],
     deaths: [],
     gates: [
-      { id: "ten-interviews", label: "10 interviews", kind: "interviews", min: 10 },
+      { id: "ten-conversations", label: "10 conversations", kind: "conversations", min: 10 },
       { id: "three-commitments", label: "3 commitments", kind: "commitments", min: 3 },
       { id: "wrote-it", label: "Wrote it down", kind: "manual" },
     ],
@@ -145,7 +145,7 @@ test("journey gates are computed from evidence", () => {
   const ws = emptyWorkspace();
   let results = evaluateJourney(stages, ws, { applicationQuestions: 10 });
   assert.equal(currentStage(results)?.stage.id, "users");
-  assert.equal(results[0].gates[0].detail, "0 of 10 interviews logged");
+  assert.equal(results[0].gates[0].detail, "0 of 10 real conversations");
   assert.equal(results[0].gates[2].manual, true);
 
   for (let i = 0; i < 10; i += 1) {

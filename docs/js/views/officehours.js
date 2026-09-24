@@ -6,9 +6,10 @@
 
 import { QUESTIONS, STAGE_OPTIONS, buildDiagnosisPrompt, parseDiagnosis, questionsFor, sessionToMarkdown } from "../officehours.js";
 import { button, download, el, field, formatDate, link, replace, select, textarea } from "../render.js";
+import { memoryBrief } from "../partner.js";
 import { newId, today } from "../workspace.js";
 import { GSTACK_URL } from "../config.js";
-import { aiPanel, copyButton, empty, pageHeader, section } from "./ui.js";
+import { aiPanel, copyButton, empty, section } from "./ui.js";
 
 /**
  * @typedef {import("./ui.js").App} App
@@ -98,7 +99,7 @@ export function renderOfficeHours(app) {
 
   const panel = aiPanel(app, {
     runLabel: "Get my diagnosis",
-    getPrompt: () => (Object.keys(currentAnswers()).length > 0 ? buildDiagnosisPrompt(app.ws.founder, currentAnswers()) : ""),
+    getPrompt: () => (Object.keys(currentAnswers()).length > 0 ? buildDiagnosisPrompt(app.ws.founder, currentAnswers(), memoryBrief(app.ws)) : ""),
     onAnswer: (text) => {
       const diagnosis = parseDiagnosis(text);
       if (!diagnosis) return "Could not find a diagnosis in that answer. Ask the AI to reply with only the JSON object.";
@@ -139,12 +140,11 @@ export function renderOfficeHours(app) {
   return el(
     "div",
     {},
-    pageHeader(
-      "Office hours",
-      "The six forcing questions",
-      "Answer like you are sitting across from a YC partner. Vague answers get pushed. You leave with one concrete assignment for this week.",
+    section(
+      "Office hours: the six forcing questions",
+      el("p", {}, "Answer like you are sitting across from a YC partner. Vague answers get pushed. You leave with one concrete assignment for this week."),
+      field("Where are you?", stage, "You get the three questions that matter most at your stage."),
     ),
-    section("Where are you?", field("Stage", stage, "You get the three questions that matter most at your stage.")),
     questionsBox,
     section("Get pushed back on", panel, saveOnly, result),
     section("Past sessions", sessions),

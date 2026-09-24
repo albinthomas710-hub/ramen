@@ -1,0 +1,23 @@
+{
+  "id": "emergent-ventures-india",
+  "name": "Emergent Ventures India",
+  "url": "https://www.mercatus.org/emergent-ventures",
+  "kind": "grant",
+  "summary": "Tyler Cowen's fast grants for ambitious people. The India program funds very young builders (the 19th cohort, Sept 2026, included 16- and 18-year-olds).",
+  "amount": "Grants; amounts vary",
+  "ageMin": null,
+  "ageMax": null,
+  "countries": [
+    "IN"
+  ],
+  "stages": [
+    "idea",
+    "building",
+    "launched",
+    "revenue"
+  ],
+  "cadence": "Rolling",
+  "eligibility": "Ambitious individuals with projects; India-focused cohorts. There is no fixed age rule in the announcements.",
+  "sourceUrl": "https://marginalrevolution.com/marginalrevolution/2026/09/emergent-ventures-india-19th-cohort.html",
+  "verifiedAt": "2026-09-24"
+}

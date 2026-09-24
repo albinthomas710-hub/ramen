@@ -1,0 +1,21 @@
+{
+  "id": "south-park-commons",
+  "name": "South Park Commons",
+  "url": "https://www.southparkcommons.com/",
+  "kind": "fellowship",
+  "summary": "A community for builders in the '-1 to 0' phase, before they have picked an idea, with a Founder Fellowship for those ready to start.",
+  "amount": "Residency: no cost, no equity. Fellowship funding: see site",
+  "ageMin": null,
+  "ageMax": null,
+  "countries": [
+    "any"
+  ],
+  "stages": [
+    "idea",
+    "building"
+  ],
+  "cadence": "See the site",
+  "eligibility": "Pre-idea to pre-launch builders. The program is in person; check locations.",
+  "sourceUrl": "https://www.southparkcommons.com/",
+  "verifiedAt": "2026-09-24"
+}

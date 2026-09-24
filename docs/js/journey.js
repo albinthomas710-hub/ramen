@@ -1,19 +1,27 @@
 /**
  * The founder journey: seven stages, each with exit gates.
  *
- * A gate is either computed from the founder's own data (interviews logged,
- * commitments, weeks of growth...) or, when there is nothing to measure,
- * self-reported and labelled as such. Progress is evidence, not checkboxes.
+ * A gate is either computed from the founder's own data (reach-outs,
+ * conversations, commitments, payments, weeks of growth...) or, when there is
+ * nothing to measure, self-reported and labelled as such. Progress is
+ * evidence, not checkboxes.
  */
 
 import { averageWeeklyGrowth, defaultAlive } from "./growth.js";
 import { summarizeInterviews } from "./interviews.js";
+import { pipelineQuotes, totalFunnel } from "./pipeline.js";
+import { streak } from "./weekly.js";
 
 export const GATE_KINDS = Object.freeze([
   "manual",
-  "interviews",
+  "leads",
+  "outreach",
+  "conversations",
   "commitments",
+  "paid",
   "painQuotes",
+  "streak",
+  "mockInterviews",
   "officeHours",
   "metricEntries",
   "metricLatest",
@@ -39,7 +47,7 @@ export const GATE_KINDS = Object.freeze([
  * Evaluate one gate against the workspace.
  * @param {Gate} gate
  * @param {Workspace} ws
- * @param {{applicationQuestions: number}} context
+ * @param {{applicationQuestions: number, today?: string}} context
  * @returns {GateResult}
  */
 export function evaluateGate(gate, ws, context) {
@@ -63,12 +71,24 @@ export function evaluateGate(gate, ws, context) {
       const met = ws.checks[gate.id] === true;
       return { ...base, manual: true, met, progress: met ? 1 : 0, detail: met ? "Self-reported: done" : "Self-reported" };
     }
-    case "interviews":
-      return count(ws.interviews.length, min, "interviews logged");
-    case "commitments":
-      return count(summarizeInterviews(ws.interviews).commitments, min, "commitments (time, reputation or money)");
+    case "leads":
+      return count(ws.leads.length, min, "people saved to your pipeline");
+    case "mockInterviews":
+      return count(ws.mockInterviews.length, min, "mock YC interviews");
+    case "outreach":
+      return count(totalFunnel(ws.leads).reachOuts, min, "people reached out to");
+    case "conversations":
+      return count(totalFunnel(ws.leads).conversations + ws.interviews.length, min, "real conversations");
+    case "commitments": {
+      const f = totalFunnel(ws.leads);
+      return count(f.commitments + summarizeInterviews(ws.interviews).commitments, min, "commitments (time, reputation or money)");
+    }
+    case "paid":
+      return count(totalFunnel(ws.leads).paid, min, "paying customers");
+    case "streak":
+      return count(streak(ws.updates, context.today ?? new Date().toISOString().slice(0, 10)).weeks, min, "week streak of updates");
     case "painQuotes":
-      return count(summarizeInterviews(ws.interviews).quotes.length, min, "verbatim pain quotes");
+      return count(summarizeInterviews(ws.interviews).quotes.length + pipelineQuotes(ws.leads).length, min, "verbatim pain quotes");
     case "officeHours":
       return count(ws.officeHours.length, min, "office hours sessions");
     case "metricEntries":
@@ -101,7 +121,7 @@ export function evaluateGate(gate, ws, context) {
       return count(answered, need, "application answers drafted");
     }
     case "weekly":
-      return count(ws.weekly.length, min, "weekly check-ins");
+      return count(ws.updates.filter((u) => !u.frozen).length, min, "weekly updates");
     case "resources":
       return count(ws.resources.length, min, "resources in your library");
     default:
@@ -113,7 +133,7 @@ export function evaluateGate(gate, ws, context) {
  * Evaluate every stage. A stage is complete when all its gates are met.
  * @param {Stage[]} stages
  * @param {Workspace} ws
- * @param {{applicationQuestions: number}} context
+ * @param {{applicationQuestions: number, today?: string}} context
  * @returns {StageResult[]}
  */
 export function evaluateJourney(stages, ws, context) {

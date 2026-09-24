@@ -21,7 +21,9 @@ Rule one: never post a number you didn't measure.
 
 Show HN draft:
 
-> Ramen is a free, open-source web app that turns YC-style startup advice into a path with exit gates you can only pass with evidence: 10 logged customer interviews with 3 real commitments, 5% weekly growth over four weeks, and so on. It includes a Mom Test question linter, PG's default-alive calculator, office-hours questions adapted from gstack, and an application studio that pulls your real numbers. No server, no account: everything stays in your browser, and AI is optional (your own free Gemini key, or copy/paste into any chat AI). The resource library is community-maintained through GitHub issues. I'm 17 and building it to find my own startup. Feedback very welcome, especially on the gates.
+> Show HN: Ramen, an open-source "season OS" that gets you users, not features
+>
+> AI made building an MVP almost free. The hard part left is people: finding someone in pain, reaching them, and getting a commitment. Ramen is a free, browser-only loop for that. A pain radar searches Hacker News, GitHub issues and Stack Exchange for people complaining. The pipeline tracks each person from found to paid. An outreach studio drafts the message and lints out pitches and "would you use this?". Every Monday you post a weekly update to your own GitHub build log, with a streak (and freezes). An AI partner reads your logs for weekly reviews and a timed 10-minute mock YC interview. No server, no account; AI is optional (your own free Gemini key or copy/paste). I'm 17 and using it to find my own first customers; my build log is public. Feedback welcome, especially on the outreach linter.
 
 Stay online for 3-4 hours. Answer every comment. Never ask for upvotes.
 

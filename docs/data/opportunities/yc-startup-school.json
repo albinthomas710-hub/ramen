@@ -1,0 +1,23 @@
+{
+  "id": "yc-startup-school",
+  "name": "YC Startup School",
+  "url": "https://www.startupschool.org/",
+  "kind": "course",
+  "summary": "YC's free online program with weekly progress updates and a founder community. 45% of a recent YC batch had done it.",
+  "amount": "Free",
+  "ageMin": null,
+  "ageMax": null,
+  "countries": [
+    "any"
+  ],
+  "stages": [
+    "idea",
+    "building",
+    "launched",
+    "revenue"
+  ],
+  "cadence": "Always open",
+  "eligibility": "Open to anyone.",
+  "sourceUrl": "https://www.startupschool.org/faq",
+  "verifiedAt": "2026-09-24"
+}

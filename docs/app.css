@@ -256,3 +256,69 @@ td.down { color: var(--bad); }
 .welcome { border-color: var(--accent); background: var(--accent-wash); }
 
 .footer { color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--rule); margin-top: 40px; padding-top: 16px; }
+
+/* ---- v2: daily loop ---- */
+.todos { list-style: none; padding: 0; margin: 12px 0 0; }
+.todo { border-top: 1px solid var(--rule); padding: 12px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.todo .row-actions { margin: 0 0 0 auto; }
+.daily { display: grid; gap: 6px; margin-bottom: 8px; }
+.delta { font-family: var(--mono); font-size: 0.85rem; color: var(--muted); }
+.delta.up { color: var(--ok); }
+.delta.down { color: var(--bad); }
+.funnel-line { font-family: var(--mono); font-size: 0.9rem; color: var(--muted); }
+
+/* radar */
+.search-row { display: flex; gap: 8px; }
+.search-row input { flex: 1; }
+.check.inline { display: inline-flex; margin: 0 12px 0 0; }
+.link-button { background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; text-underline-offset: 0.2em; font-size: inherit; cursor: pointer; }
+.signals { display: grid; gap: 12px; margin-bottom: 20px; }
+.signal { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 14px 18px; }
+.signal.hot { border-left: 4px solid var(--accent); }
+.signal h3 { font-size: 1.02rem; margin: 4px 0; }
+.signal-meta { margin: 0; font-size: 0.82rem; color: var(--muted); }
+.signal-text { margin: 6px 0; white-space: pre-line; font-size: 0.95rem; }
+.badge.pain { background: var(--accent-wash); color: var(--accent); font-weight: 600; }
+
+/* pipeline board */
+.board { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); margin-bottom: 20px; }
+.column { background: var(--sunk); border-radius: var(--radius); padding: 10px; min-width: 0; }
+.column h2 { font-family: var(--body); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; display: flex; justify-content: space-between; margin: 2px 4px 8px; }
+.column .count { font-family: var(--mono); color: var(--muted); }
+.column ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.lead { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 10px; display: flex; flex-direction: column; gap: 4px; }
+.lead.overdue { border-color: var(--accent); }
+.lead-name { font-weight: 600; text-decoration: none; }
+.lead-quote { font-size: 0.85rem; color: var(--muted); }
+.lead .row-actions { margin-top: 4px; }
+.plain { list-style: none; padding: 0; }
+.timeline { padding-left: 20px; font-family: var(--mono); font-size: 0.85rem; }
+.their-words { background: var(--surface); border-radius: 8px; padding: 10px 14px; }
+
+/* weekly + card */
+.card-canvas { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--rule); margin-top: 12px; display: block; }
+.slider-row input[type="range"] { accent-color: var(--accent); }
+
+/* partner */
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
+.tab { border-radius: 999px; }
+.tab.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.clock { font-family: var(--mono); font-size: 1.4rem; font-weight: 600; margin: 0 0 8px; }
+.transcript { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 8px; }
+.transcript li { padding: 10px 14px; border-radius: 10px; display: grid; gap: 2px; max-width: 90%; }
+.transcript li.partner { background: var(--sunk); }
+.transcript li.founder { background: var(--accent-wash); margin-left: auto; }
+.transcript .who { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.checklist { list-style: none; padding: 0; }
+.checklist .ok { color: var(--ok); }
+.checklist .no { color: var(--bad); }
+.pre { white-space: pre-wrap; font-size: 0.9rem; }
+.verdict-invite { background: var(--ok-wash); }
+.verdict-no { background: var(--bad-wash); }
+
+/* opportunities */
+.badge.elig-yes { background: var(--ok-wash); color: var(--ok); font-weight: 600; }
+.badge.elig-check { background: var(--warn-wash); }
+.badge.elig-no { background: var(--bad-wash); color: var(--bad); }
+.opp-no { opacity: 0.7; }
+.log-entry ul { padding-left: 20px; }

@@ -4,11 +4,11 @@
  */
 
 import { evaluateJourney } from "../journey.js";
-import { button, download, el, field, input, link, setStatus, statusLine, textarea } from "../render.js";
+import { button, download, el, field, input, link, select, setStatus, statusLine, textarea } from "../render.js";
 import { founderLog } from "../report.js";
 import { exportWorkspace, parseImport } from "../store.js";
-import { today } from "../workspace.js";
-import { pageHeader, section } from "./ui.js";
+import { REPO_PATTERN, today } from "../workspace.js";
+import { COUNTRIES, pageHeader, section } from "./ui.js";
 
 /**
  * @param {import("./ui.js").App} app
@@ -19,14 +19,29 @@ function profileSection(app) {
   const name = input({ type: "text", maxlength: 200, value: f.name, autocomplete: "given-name" });
   const company = input({ type: "text", maxlength: 200, value: f.company });
   const oneLiner = textarea({ rows: 2, maxlength: 500, placeholder: "Who has what problem, and what you do about it. Two sentences max." }, f.oneLiner);
+  const age = input({ type: "number", min: 10, max: 99, inputmode: "numeric", value: f.age || "" });
+  const country = select({}, COUNTRIES, f.country);
+  const repo = input({ type: "text", maxlength: 140, value: f.logRepo, placeholder: "your-github-name/build-log" });
   const status = statusLine();
   const save = button("Save profile", () => {
+    const repoValue = repo.value.trim().replace(/^https:\/\/github\.com\//, "").replace(/\/$/, "");
+    if (repoValue && !REPO_PATTERN.test(repoValue)) return setStatus(status, "Build-log repo must look like owner/repo.", true);
     f.name = name.value.trim();
     f.company = company.value.trim();
     f.oneLiner = oneLiner.value.trim();
+    f.age = Math.max(0, Math.min(99, Math.round(Number(age.value) || 0)));
+    f.country = country.value;
+    f.logRepo = repoValue;
     setStatus(status, app.persist() ? "Saved." : "Your browser refused to save. Export a backup instead.", false);
   }, { class: "primary" });
-  return section("Profile", el("div", { class: "form-grid" }, field("Your name", name), field("Company or project", company)), field("One-liner", oneLiner), save, status);
+  return section(
+    "Profile",
+    el("div", { class: "form-grid" }, field("Your name", name), field("Company or project", company), field("Age", age, "Only used to match programs"), field("Country", country)),
+    field("One-liner", oneLiner),
+    field("Public build-log repo", repo, "A public GitHub repo where your weekly updates are published"),
+    save,
+    status,
+  );
 }
 
 /**

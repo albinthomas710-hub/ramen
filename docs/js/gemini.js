@@ -217,3 +217,35 @@ export function candidateText(payload) {
   if (!text.trim()) throw new ProviderError("Gemini sent an empty answer. Try again.", 200);
   return text;
 }
+
+/**
+ * Multi-turn chat: send the conversation so far (and optional system
+ * instructions) and return the model's next message as plain text.
+ * @param {string} apiKey
+ * @param {string} model
+ * @param {Array<{role: "user" | "model", text: string}>} turns
+ * @param {{system?: string, fetchImpl?: typeof fetch, signal?: AbortSignal}} [options]
+ * @returns {Promise<string>}
+ */
+export async function chat(apiKey, model, turns, options = {}) {
+  const { fetchImpl = globalThis.fetch, signal, system } = options;
+  const key = requireKey(apiKey);
+  if (typeof model !== "string" || !MODEL_PATTERN.test(model)) {
+    throw new ProviderError("That Gemini model name is not valid.", 0);
+  }
+  if (!Array.isArray(turns) || turns.length === 0) throw new ProviderError("There is nothing to send yet.", 0);
+  /** @type {Record<string, unknown>} */
+  const body = {
+    contents: turns.map((t) => ({ role: t.role, parts: [{ text: t.text }] })),
+    generationConfig: { temperature: 0.6 },
+  };
+  if (system) body.systemInstruction = { parts: [{ text: system }] };
+  const response = await safeFetch(
+    fetchImpl,
+    `${GEMINI_BASE_URL}/${model}:generateContent`,
+    { method: "POST", headers: headers(key), body: JSON.stringify(body), signal, credentials: "omit", referrerPolicy: "no-referrer" },
+    "Gemini",
+  );
+  if (!response.ok) throw await geminiError(response, key);
+  return candidateText(await readJson(response, "Gemini"));
+}

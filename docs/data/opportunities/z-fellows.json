@@ -1,0 +1,22 @@
+{
+  "id": "z-fellows",
+  "name": "Z Fellows",
+  "url": "https://www.zfellows.com/",
+  "kind": "fellowship",
+  "summary": "A one-week program for technical builders of any age, with an optional small investment.",
+  "amount": "Optional $10K (see site for terms)",
+  "ageMin": null,
+  "ageMax": null,
+  "countries": [
+    "any"
+  ],
+  "stages": [
+    "idea",
+    "building",
+    "launched"
+  ],
+  "cadence": "Rolling cohorts",
+  "eligibility": "Technical builders of all ages; solo founders are fine.",
+  "sourceUrl": "https://www.zfellows.com/",
+  "verifiedAt": "2026-09-24"
+}

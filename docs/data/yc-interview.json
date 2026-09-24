@@ -1,0 +1,14 @@
+[
+  { "id": "what", "text": "What are you working on?", "why": "YC's guide says this is typically the first question. Answer in one or two plain sentences." },
+  { "id": "who", "text": "Who exactly wants this? Tell me about one specific user.", "why": "Partners want a real person, not a category." },
+  { "id": "how-know", "text": "How do you know they need it? What were they doing before you?", "why": "Evidence of demand and knowledge of the status quo." },
+  { "id": "users", "text": "How many users do you have, and how many come back every week?", "why": "YC asks how much users use the product and whether they stick around." },
+  { "id": "growth", "text": "What has your growth been over the last few weeks?", "why": "YC's guide lists growth as a core interview topic." },
+  { "id": "acquisition", "text": "Where do new users come from?", "why": "From YC's list of interview questions." },
+  { "id": "reluctant", "text": "What makes people try you, and why do the reluctant ones hold back?", "why": "From YC's list of interview questions." },
+  { "id": "surprise", "text": "What has surprised you about how people use it?", "why": "Shows whether you actually watch your users." },
+  { "id": "competition", "text": "Who are your competitors, and what do you understand that they don't?", "why": "Know exactly what is wrong with existing products." },
+  { "id": "money", "text": "How will you make money, and how big could this get?", "why": "Partners look for a credible path to a very large business." },
+  { "id": "obstacle", "text": "What's the biggest obstacle right now?", "why": "Be candid about obstacles; partners notice when you hide them." },
+  { "id": "why-you", "text": "Why are you the right person to build this? Who does what on your team?", "why": "Founders matter more than the idea." }
+]

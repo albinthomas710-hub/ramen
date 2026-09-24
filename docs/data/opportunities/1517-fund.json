@@ -1,0 +1,23 @@
+{
+  "id": "1517-fund",
+  "name": "1517 Fund",
+  "url": "https://www.1517fund.com/",
+  "kind": "grant",
+  "summary": "A venture fund and grant program that backs dropouts and students building things.",
+  "amount": "See the official site",
+  "ageMin": null,
+  "ageMax": null,
+  "countries": [
+    "any"
+  ],
+  "stages": [
+    "idea",
+    "building",
+    "launched",
+    "revenue"
+  ],
+  "cadence": "Rolling",
+  "eligibility": "Students and dropouts; check the site for current programs.",
+  "sourceUrl": "https://www.1517fund.com/",
+  "verifiedAt": "2026-09-24"
+}
