@@ -1,0 +1,23 @@
+{
+  "id": "creditable",
+  "name": "Creditable Builder Program",
+  "url": "https://creditable.vc/apply",
+  "kind": "community",
+  "summary": "Apply with an idea, demo or deck. Selected builders can get a funded AI plan, join a builder network and get help finding eligible credits.",
+  "amount": "$200/month AI plan under a separate 7% equity agreement. No cash award.",
+  "ageMin": null,
+  "ageMax": null,
+  "countries": [
+    "any"
+  ],
+  "stages": [
+    "idea",
+    "building",
+    "launched",
+    "revenue"
+  ],
+  "cadence": "Applications open. Check the official site for updates.",
+  "eligibility": "Builders anywhere can apply for free, alone or with peers. Applying creates no commitment. Provider credit decisions are separate.",
+  "sourceUrl": "https://creditable.vc/apply",
+  "verifiedAt": "2026-12-14"
+}
